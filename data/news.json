@@ -1,92 +1,99 @@
 {
-  "updatedAt": "2026-11-28T04:35:30.523Z",
+  "updatedAt": "2026-11-29T03:32:21.503Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "11월 28일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. kihoilbo.co.kr, ppss.kr, thescoop.co.kr 등에서 보도되었으며, 증시, 달러, 11월 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "11월 29일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. newsis.com, opinionnews.co.kr, bntnews.co.kr 등에서 보도되었으며, 300만, 리알, 이란 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "[11월 넷째 주 세계경제동향 브리핑] 코스닥 9.8% 급등…한미 증시 동반...",
-          "source": "kihoilbo.co.kr",
-          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042393",
-          "description": "환율 하락으로 원화 강세가 나타나며 외환시장 부담은 일부 완화됐다. 반면 국고채 3년물 금리는 11월 20일 3.642%에서 27일 3.678%로 올라 전주 대비 0.036%포인트 상승했다. 증시 반등과 함께 국내 채권금리도 소폭...",
-          "pubDate": "Sat, 28 Nov 2026 10:34:00 +0900"
+          "title": "\"시중금리 쉽게 안 내려올 것…단기채·분산투자로 대비해야\"",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887468",
+          "description": "채권·외환·대출 시장 대응 전략을 짚었다. 김 위원은 \"한국은행이 기준금리를 3.25%까지 올렸고, 점도표... 만기·환율 변수와 함께 이자상환비율 등 신용·차입 구조를 꼼꼼히 따져봐야 한다\"고 밝혔다. 대출 상환 여부에...",
+          "pubDate": "Sun, 29 Nov 2026 11:09:00 +0900"
         },
         {
-          "title": "[PPSS 경제진단] 국민연금 석 달 새 202조원 감소…국민 노후자금 위험관...",
-          "source": "ppss.kr",
-          "url": "https://www.ppss.kr/news/articleView.html?idxno=323563",
-          "description": "국민연금공단은 물가 상승 우려와 주요국 중앙은행의 긴축 기조에 따른 시장금리 상승, 원·달러 환율 하락... 국민연금은 국내 증시와 외환시장에 상당한 영향력을 행사하는 대형 기관투자자다. 자산배분이나 환헤지...",
-          "pubDate": "Sat, 28 Nov 2026 10:25:00 +0900"
+          "title": "[이번주 환율] 한은 금리 인상에 1330원대로…美 고용·증시 변동성 주목",
+          "source": "opinionnews.co.kr",
+          "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147633",
+          "description": "지난주 환율, 증시 급등락에 출렁…한은 금리 인상에 하락 30일 서울 외환시장에 따르면 지난 27일 달러·원 환율은 오후 3시30분 기준 1337.9원에 거래를 마쳤다. 전주 마지막 거래일인 20일(1336.2원)과 비교하면 1.7원...",
+          "pubDate": "Sun, 29 Nov 2026 10:30:00 +0900"
         },
         {
-          "title": "막판에 살아난 삼전닉스…12월 첫째주 '반전 드라마' 쓸까 [주간 증시해...",
-          "source": "thescoop.co.kr",
-          "url": "https://www.thescoop.co.kr/news/articleView.html?idxno=312457",
-          "description": "서울 외환시장에 따르면 27일 원·달러 환율은 전 거래일 종��(1342.7원) 대비 4.8원 떨어진 1337.9원으로 주간 거래를 마쳤다. 원·달러 환율(주간 거래 기준)이 1340원대를 밑돈 것은 지난 20일(1336.2원) 이후 5일...",
-          "pubDate": "Sat, 28 Nov 2026 10:15:00 +0900"
+          "title": "금시세·금값 29일",
+          "source": "bntnews.co.kr",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202611280122",
+          "description": "국내 외환시장에서는 달러 강세와 외국인 주식자금 유출에도 반도체 중심의 대규모 경상수지 흑자에 힘��어 원·달러 환율이 1,340원대 초반에서 대체로 안정적인 흐름을 유지하고 있다는 평가가 나온다. 국내...",
+          "pubDate": "Sun, 29 Nov 2026 09:04:00 +0900"
         },
         {
-          "title": "[외환] 글로벌 달러 강세에도 하락…얇은 장서 월말 네고",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447046",
-          "description": "28일 외환시장에서 달러-원 환율은 오전 7시 현재 전일 서울장 종가(1,337.90원) 대비 3.40원 내린 1,334.50원에 마감했다. 24시간 전인 전 거래일 뉴욕장 종가(1,343.90원) 대비로는 9.40원 하락한 수준이다. 달러-원...",
-          "pubDate": "Sat, 28 Nov 2026 09:30:00 +0900"
+          "title": "1달러에 300만 리알 턱밑 추락한 이란 화폐, 9개월 전쟁과 봉쇄가 부른 ...",
+          "source": "g-enews.com",
+          "url": "https://www.g-enews.com/view.php?ud=202611290721452223fda4f5ab74_1",
+          "description": "300만 리알 선 다가선 환율과 치솟는 장바구니 물가 비공식 외환시장 추적 사이트 본바스트 집계에서 미국 1달러는 11월 28일 약 299만 2000리알에 거래됐다. 전날 기록한 293만 8000리알에서 하루 만에 뛰어오른 수치다. 다른...",
+          "pubDate": "Sun, 29 Nov 2026 07:46:00 +0900"
         },
         {
-          "title": "삼전·하닉 44조 배당 풀렸다…증시 재투자냐, 달러 역송금이냐",
-          "source": "newsian.co.kr",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=102193",
-          "description": "환전도 당일 시장평균환율 거래나 수일간의 분산 매수를 통해 이뤄질 수 있다. 외환시장 참가자들은 배당 지급일부터 수일 동안 외국인 배당금의 약 3분의 2가 역송금되는 것으로 추정한���. 배당 확대는 장기적으로...",
-          "pubDate": "Sat, 28 Nov 2026 09:24:00 +0900"
+          "title": "이란 통화 가치, 끝 모르는 추락…美 달러당 300만 리알",
+          "source": "news1.kr",
+          "url": "https://www.news1.kr/world/middleeast-africa/6369296",
+          "description": "28일(현지시간) 로이터통신에 따르면 이란 외환시장 추적 사이트 본바스트·알란찬드 등에서 전날 이란 리알화 환율이 1달러당 최대 299만9000리알까지 올라갔다. 이란은 올해 2월 말 시작된 미국과의 전쟁이 9개월째...",
+          "pubDate": "Sun, 29 Nov 2026 05:17:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "11월 28일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. globalepic.co.kr, hansbiz.co.kr, pennmike.com 등에서 보도되었으며, 국민연금, 적립금, 채권 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "11월 29일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. chosun.com, jeonmin.co.kr, jeollailbo.com 등에서 보도되었으며, 적립금, 국민연금, 13 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "국민연금 적립금 1천664조원…국내주식 66% 선방에도 채권·대체 손실",
-          "source": "globalepic.co.kr",
-          "url": "https://www.globalepic.co.kr/view.php?ud=2026112812202860437cc35ccc5c_29",
-          "description": "해외채권은 금리 상승에 원·달러 환율 하락(1,358.4원/달러, 전년 말 대비 -5.33%)까지 겹치며 -7.20%로 낙폭을 키웠다. 이자·배당수익과 외화환산 손익, 입수 가능 시점의 공정가치 평가액을 반영하는...",
-          "pubDate": "Sat, 28 Nov 2026 12:26:00 +0900"
+          "title": "증안펀드로 돈 빨리나?...채권시장도 촉각",
+          "source": "chosun.com",
+          "url": "https://www.chosun.com/economy/stock-finance/2026/11/29/Z3VWZ4XKW5FW7DRAEAOBRP55PA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "description": "단기 출자 아니어서 채권 영향 제한적일 듯 다만 최근 채권금리 하락을 외국인 국채선물 매수가 주도한 만큼 당장 수급에 미치는 영향은 크지 않을 것으로 보는 시각도 있다. 다른 증권사 채권 운용역은 약정액을...",
+          "pubDate": "Sun, 29 Nov 2026 11:47:00 +0900"
         },
         {
-          "title": "국민연금 적립금 202조 감소…채권·대체투자 부진",
-          "source": "hansbiz.co.kr",
-          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888256",
-          "description": "물가 상승 우려와 주요국 중앙은행의 긴축 기조가 이어지면서 국내외 채권금리가 올랐고, 이에 따른 채권 평가가치 하락이 수익률을 끌어내렸다. 국고채 3년물 금리는 지난해 말보다 106.4bp(1bp=0.01%포인트)...",
-          "pubDate": "Sat, 28 Nov 2026 11:54:00 +0900"
+          "title": "국민연금 적립금 석달 만에 202조 증발…1663조7000억원",
+          "source": "jeonmin.co.kr",
+          "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451275",
+          "description": "채권은 금리 상승이 발목을 잡았다. 물가 상승 우려와 주요국 중앙은행의 긴축 기조로 지난해 말보다 국고채 3년물 금리는 106.4bp(4.015%), 미국 국채 10년물 금리는 106.9bp(5.236%) 올랐다. 국내채권은 금리 상승에...",
+          "pubDate": "Sun, 29 Nov 2026 11:40:00 +0900"
         },
         {
-          "title": "증시 조정에 국민연금 수익률 '반토막'...석 달 새 적립금 202조 줄었다",
-          "source": "pennmike.com",
-          "url": "https://www.pennmike.com/news/articleView.html?idxno=132987",
-          "description": "기금운용본부는 물가 상승 우려와 주요국 중앙은행의 긴축 기조로 인한 금리 상승을 채권 부진의 배경으로 꼽았다. 해외채권과 대체투자에는 원·달러 환율 하락도 영향을 줬다. 환율은 6월 말 1541.5원에서 9월 말...",
-          "pubDate": "Sat, 28 Nov 2026 10:54:00 +0900"
+          "title": "국민연금기금, 9월 말 적립금 1664조...누적 수익률 13.28%",
+          "source": "jeollailbo.com",
+          "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818149",
+          "description": "물가 상승 우려와 주요국 중앙은행의 긴축 기조로 시장���리가 오르면서 국내외 채권의 평가 가치가 떨어졌다. 국내채권 수익률은 -3.25%를 기록했으며, 해외채권은 원·달러 환율 하락까지 겹치면서 -7.20%로 자산군...",
+          "pubDate": "Sun, 29 Nov 2026 11:36:00 +0900"
         },
         {
-          "title": "달러예금보다 美국채가 낫다고?…내게 맞는 달러 투자법 [머니 트레이스...",
-          "source": "sedaily.com",
-          "url": "https://www.sedaily.com/article/20120105?ref=naver",
-          "description": "채권에 표시된 ‘표면금리’는 채권에 적힌 원금인 액면금액을 기준으로 주는 이자의 비율이다. 가령 액면금액이 100달러이고 표면금리가 연 4%인 채권은 매년 4달러의 이자를 지급한다. 이 채���을 100달러보다 싸게 사서...",
-          "pubDate": "Sat, 28 Nov 2026 10:31:00 +0900"
+          "title": "국민연금, 국내주식 66% 수익이 실적 이끌어..3분기 적립금 1664조원",
+          "source": "kpenews.com",
+          "url": "https://kpenews.com/View.aspx?No=4334311",
+          "description": "해외채권은 금리 상승에 원·달러 환율이 5.33%(1358.4원) 내린 탓까지 겹쳐 마이너스 7.20%를 기록했다. 대체투자 역시 이자·배당수익에도 환차손 영향으로 마이너스 1.24%로 집계됐다. 9월 말 기준 자산별 비중은...",
+          "pubDate": "Sun, 29 Nov 2026 11:04:00 +0900"
         },
         {
-          "title": "국민연금 \"적립금 202조원 감소\"…3분기 수익률 반토막",
-          "source": "ppss.kr",
-          "url": "https://www.ppss.kr/news/articleView.html?idxno=323542",
-          "description": "반면, 국내 채권은 금리 상승과 함께 평가 가치가 낮아지면서 수익률이 –3.25%로 떨어졌다. 해외채권은 금리 인상과 원·달러 환율 하락 영향으로 –7.20%의 수익률을 기록했다. 대체투자자산의 수익률은 이자...",
-          "pubDate": "Sat, 28 Nov 2026 10:12:00 +0900"
+          "title": "\"금값 바닥은 금리 정점에\"…유동성 회복이 반등 열쇠",
+          "source": "ntoday.co.kr",
+          "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131197",
+          "description": "금은 이자를 지급하지 않기 때문에 금리가 높아질수록 채권 등 이자 수익을 제공하는 자산과 비교해 투자 매력이 낮아진다. 반대로 추가 금리 인상 가능성이 약해지고 향후 금리 인하 기대가 커지면 금 보유에 따른...",
+          "pubDate": "Sun, 29 Nov 2026 10:06:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "11월 28일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. sisajournal-e.com, kukinews.com, news2day.co.kr 등에서 보도되었으며, 금리, 보험사, 우려 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "11월 29일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. yna.co.kr, sisajournal-e.com, kukinews.com 등에서 보도되었으며, 금리, 보험사, 자본확충 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
+        {
+          "title": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+          "source": "yna.co.kr",
+          "url": "https://www.yna.co.kr/view/AKR20261128031000008?input=1195m",
+          "description": "한화생명·KB손보 잇단 발행…ABL생명·흥국화재도 추진 올해 들어 후순위채 발행을 크게 줄였던... 실제 보험사들은 2023년 새 회계제도(IFRS17)와 신지급여력제도(K-ICS·킥스) 도입 이후 자본성증권을 적극적으로 발행해...",
+          "pubDate": "Sun, 29 Nov 2026 06:25:00 +0900"
+        },
         {
           "title": "\"지금이 기회\"···시중금리 하락에 금융사 잇단 자본확충",
           "source": "sisajournal-e.com",
@@ -105,7 +112,7 @@
           "title": "금리 인상에도 장기채 금리 하락세···보험사, 건전성 악화 '우려'",
           "source": "sisajournal-e.com",
           "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425348",
-          "description": "지난해 6월 말 기준 전체 생보사 가운데 KDB생명과 푸본현대생명의 경과조치 전 ���스비율이 각각 78.66%, 79.54... 보험연구원에 따르면 현대해상·KB손보·DB손보·메리츠화재·농협손보·롯데손보·한화손보·흥국화재...",
+          "description": "지난해 6월 말 기준 전체 생보사 가운데 KDB생명과 푸본현대생명의 경과조치 전 킥스비율이 각각 78.66%, 79.54... 보험연구원에 따르면 현대해상·KB손보·DB손보·메리츠화재·농협손보·롯데손보·한화손보·흥국화재...",
           "pubDate": "Thu, 26 Nov 2026 17:30:00 +0900"
         },
         {
@@ -114,54 +121,47 @@
           "url": "https://www.news2day.co.kr/article/20261126500089",
           "description": "지주계 순익 31.4% 급감 부채 할인 효과로 킥스 방어 저축성 해지·조달비용 오름세 위 이미지는 기사... 상장 보험사 가운데 메리츠화재는 3분기 투자손익이 394억원으로 88% 급감했고, 한화생명은 누적 1073억원의...",
           "pubDate": "Thu, 26 Nov 2026 10:22:00 +0900"
-        },
-        {
-          "title": "삼성생명, '실적 한파' 속 성장세...홍원학 '내년 M&A·밸류업' 기대감",
-          "source": "financialpost.co.kr",
-          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=286108",
-          "description": "◆ '투자손익 추락' 업권 전반 고난 중에 삼성생명, 나홀로 성장세 지속 삼성생명·한화생명·교보생명... 삼성생명의 3분기 지급여력비율(K-ICS·킥스)은 209%, 기본자본 킥스 비율은 176%에 달한다. 지난해(각각 208%, 177%)와...",
-          "pubDate": "Thu, 26 Nov 2026 08:14:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "11월 28일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. kjdaily.com, newsis.com, topstarnews.net 등에서 보도되었으며, 52, 주간, 삼성전자 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "11월 29일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. fnnews.com, hankookilbo.com, chosun.com 등에서 보도되었으며, 반도체, 가계, 몫은 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "에이치브이엠·미래에셋벤처투자 주간 52%·48% 급등",
-          "source": "kjdaily.com",
-          "url": "http://www.kjdaily.com/article.php?aid=1795839941693759276",
-          "description": "산업통상부의 로봇 학습 데이터 표준화 추진과 삼성전자의 휴머노이드 로봇 사업 확대 기대가... 26~30위는 금양그린파워(43.38%), TPC로보틱스(42.86%), 스피어(42.82%), 아이티엠반도체(42.70%), 영흥(42.64%) 순이다....",
-          "pubDate": "Sat, 28 Nov 2026 13:28:00 +0900"
+          "title": "한은 \"반도체 초과 부가가치 576조..기업이 57%, 가계 몫은 7%\"",
+          "source": "fnnews.com",
+          "url": "https://www.fnnews.com/news/202611271701100780",
+          "description": "상장기업 패널 분석 결과 전년 말 현금 보유가 10% 늘면 이듬해 실물투자가 1.5~1.7% 증가하는 경향을 보였는데, 올해 상반기 말 기준 삼성전자와 SK하이닉스 등 양대 반도체 기업의 현금 보유액은 장기 평균(2015~2025년)의...",
+          "pubDate": "Sun, 29 Nov 2026 12:31:00 +0900"
         },
         {
-          "title": "\"6년 만에 찾아온 기회\"…21년차 전업투자자의 폭락장 대응법",
-          "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261128_0003887037",
-          "description": "투자 종목으로는 삼성전자와 SK하이닉스 등 대형주를 추천했다. 반도체 소재·부품·장비 관련 중소형주의 경우 증시가 회복되더라도 주가가 이전 수준으로 돌아오지 못할 가능성이 있다고 경고했다. 김씨는 \"반도체에...",
-          "pubDate": "Sat, 28 Nov 2026 13:23:00 +0900"
+          "title": "젠슨 황 청문회 앞두고 힘 얻는 中견제론… 한국 반도체도 촉각",
+          "source": "hankookilbo.com",
+          "url": "https://www.hankookilbo.com/news/article/A2026112909590005575?did=NA",
+          "description": "법안이 통과돼 대중국 반도체 제조장비 수출 통제 범위가 확대되면 삼성전자와 SK하이닉스의 중국 공장 내 장비 반입 및 설비 업그레이드에도 차질이 빚어질 수 있다. 물론 매치법 통과가 곧바로 한국 기업의 피해로...",
+          "pubDate": "Sun, 29 Nov 2026 12:26:00 +0900"
         },
         {
-          "title": "삼성전자·SK하이닉스 주간 거래대금 35.1조…비중 50.9%로 하락",
-          "source": "kjdaily.com",
-          "url": "http://www.kjdaily.com/article.php?aid=1795839401693758276",
-          "description": "24일에는 젠슨 황 엔비디아 최고경영자(CEO)의 경영 복귀 소식에 미국 반도체주가 급등하면서 삼성전��와 SK하이닉스도 반등했다. 반면 25일에는 인공지능(AI) 투자 수익성에 대한 우려와 미국 반도체주...",
-          "pubDate": "Sat, 28 Nov 2026 13:18:00 +0900"
+          "title": "‘반도체 초과이익’ 어디로?...“77%가 금융자산, 민간 소비론 1%만”",
+          "source": "chosun.com",
+          "url": "https://www.chosun.com/economy/economy_general/2026/11/29/Y3I6K2MRG5BPFJJQLTVNKHTGTU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "description": "미국이 주도하는 인공지능(AI) 호황으로 삼성전자·SK하이닉스의 이익이 급증하며 경제성장률을 끌어올리고 있지만 그 돈이 가계의 ‘지갑’으로 흘러든다고 확신하긴 아직 이르다는 뜻이다. 앞서 한국은행은 반도체...",
+          "pubDate": "Sun, 29 Nov 2026 12:21:00 +0900"
         },
         {
-          "title": "삼성전자 주가 고점 대비 52% 하락…현금 214조원·M&A 승부수",
-          "source": "topstarnews.net",
-          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16288352",
-          "description": "현재 구체적인 신규 인수 대상이나 투자 규모는 공식 발표되지 않았다. 향후 M&A 발표와 주주환원 정책, 반도체 실적 지속 여부가 삼성전자의 기업가치 재평가에 영향을 미칠 전망이다.",
-          "pubDate": "Sat, 28 Nov 2026 13:08:00 +0900"
+          "title": "“반도체 초호황이라는데”… 추가 소득 576조원 중 가계 몫은 7%뿐",
+          "source": "seoul.co.kr",
+          "url": "https://www.seoul.co.kr/news/economy/2026/11/29/20261129500040?wlog_tag3=naver",
+          "description": "반면 이번에는 인공지능(AI) 확산으로 반도체 수요 자체가 크게 늘었다. 보고서에 인용된 블룸버그 전망치에 따르면 삼성전자와 SK하이닉스의 전체 설비투자 규모는 올해 124조원에서 내년 162조원, 2028년 196조원으로...",
+          "pubDate": "Sun, 29 Nov 2026 12:08:00 +0900"
         },
         {
-          "title": "‘국평 10억’ 돌파…평택 지제역에 무슨 일이",
-          "source": "mk.co.kr",
-          "url": "https://www.mk.co.kr/article/12220195",
-          "description": "인공지능(AI) 반도체 시장 성장에 따른 삼성전자 평택캠퍼스 증설도 추가적인 주거 수요 유입에 대한 기대감을 높이고 있다. 신축 아파트 분양가 상승 압력도 신규 분양 시장에 관한 관심을 높이는 요인이다. 건자재...",
-          "pubDate": "Sat, 28 Nov 2026 13:01:00 +0900"
+          "title": "반도체 호황에 초과 부가가치 576조원…가계 몫은 7%",
+          "source": "news.mtn.co.kr",
+          "url": "https://news.mtn.co.kr/article/2026112716291037896",
+          "description": "올해 상반기 말 삼성전자와 SK하이닉스의 현금 보유액이 2015~2025년 평균의 2배를 웃도는 데다 인공지능(AI) 수요 확대와 대규모 생산기지 조성 등 투자 유인도 크다는 판단이다. 다만 반도체 제조장비의 수입 의존도가...",
+          "pubDate": "Sun, 29 Nov 2026 12:02:00 +0900"
         }
       ]
     }

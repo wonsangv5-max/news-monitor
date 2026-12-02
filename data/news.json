@@ -1,167 +1,167 @@
 {
-  "updatedAt": "2026-12-01T11:33:16.657Z",
+  "updatedAt": "2026-12-02T18:01:28.412Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "12월 1일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. mk.co.kr, imnews.imbc.com, ccdn.co.kr 등에서 보도되었으며, 19년만, 환율, 상승 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 3일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. jemin.com, news.einfomax.co.kr, tongilnews.com 등에서 보도되었으며, 달러, 가치, 반등 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "엔화 100엔당 820원대 … 19년만 최저",
-          "source": "mk.co.kr",
-          "url": "https://www.mk.co.kr/article/12223208",
-          "description": "1일 서울 외환시장에서 원·엔 재정환율은 오후 3시 30분 기준 100엔당 829.33원으로 전 거래일보다 0.23원 하락했다. 장중에는 827.87원까지 떨어지는 등 엔화 약세가 뚜렷하게 나타났다. 시장에서는 일본은행이 이달...",
-          "pubDate": "Tue, 01 Dec 2026 19:54:00 +0900"
+          "title": "달러 가치 올해 6% 반등…AI 투자 열풍이 외환시장 판도 바꿨다.",
+          "source": "jemin.com",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849480",
+          "description": "미국의 재정 및 경상수지 불균형 역시 향후 외환시장에 영향을 미칠 변수로 지목된다. 한국도 이러한 국제 자금 이동에서 자유롭지 않다. 달러 가치 상승은 원화 환율과 수입 비용에 부담을 줄 수 있으며, 미국 기술주의...",
+          "pubDate": "Thu, 03 Dec 2026 01:46:00 +0900"
         },
         {
-          "title": "북한, 쌀값 5.5배·환율 7.1배 폭등‥한은 \"대규모 임금 인상이 원인\"",
-          "source": "imnews.imbc.com",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6870106_36932.html",
-          "description": "최근 북한 시장에서 물가와 환율이 급격히 오른 것과 관련해, 한국은행은 근로자 임금 인상에 따른 통화량... 원화 통화량과 외환 시장의 수급 불균형을 얼마나 효과적으로 관리할 수 있는지에 달렸다\"고 덧붙였습니다.",
-          "pubDate": "Tue, 01 Dec 2026 19:36:00 +0900"
+          "title": "달러-원, 뉴욕장서 1,320원 후반대 거래",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447740",
+          "description": "2일 외환시장에서 달러-원 환율은 오후 11시 5분 현재 전장 대비 2.30원 오른 1,328.40원으로 나타났다. 이날 달러-원 환율은 오후 3시 30분경 전장 대비 0.10원 오른 1,326.20원에 정규장 거래를 마쳤다. 전날 미...",
+          "pubDate": "Thu, 03 Dec 2026 01:10:00 +0900"
         },
         {
-          "title": "코스피, 4거래일 동안 12.5% 상승",
-          "source": "ccdn.co.kr",
-          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114938",
-          "description": "오후 3시 30분 서울 외환시장에서 원/달러 환율은 전장보다 1.3원 오른 1,326.1원이다. 증권시장안정펀드(증안펀드) 가동에 ���한 기대가 큰 가운데 간밤 미국 기술주가 강세를 보이자 국내 증시도 상승세를...",
-          "pubDate": "Tue, 01 Dec 2026 19:08:00 +0900"
+          "title": "美-日 재무 수장, 3일 밤 온라인 회담…5개월 만 환율 공조 기대감",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447739",
+          "description": "만나 외환시장 동향을 논의할 것으로 전해졌다. 양국이 약 5개월 만에 환율 공동개입 등 추가 공조��� 나설지 시장의 기대감이 커지고 있다. 2일 일본 민영방송 아사히TV는 정부 관계자를 인용해 가타야마 재무상이 3일...",
+          "pubDate": "Thu, 03 Dec 2026 01:04:00 +0900"
         },
         {
-          "title": "원·달러 환율 소폭 상승‥원·엔 또 19년만 최저치",
-          "source": "imnews.imbc.com",
-          "url": "https://imnews.imbc.com/news/2026/econo/article/6870099_36932.html",
-          "description": "서울 외환시장에서 미국 달러화 대비 원화 환율의 오후 3시 30분 기준가는 전 거래일보다 1.3원 오른 1,326.1원입니다. 어제 한 달 만에 최저 수준을 기록했던 원화 환율은 오늘은 코스피 상승과 수출 호조 소식에...",
-          "pubDate": "Tue, 01 Dec 2026 19:06:00 +0900"
+          "title": "미 달러화 강보합…유가 상승 속 달러-엔 4개월來 최고",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447735",
+          "description": "연합인포맥스(화면번호 6411)에 따르면 2일 오전 7시 39분 현재(이하 미 동부시간) 뉴욕 외환시장에서 주요... 유로-달러 환율은 1.08629달러로 전장보다 0.00040달러(0.037%) 높아졌다. 파운드-달러 환율은 1.30264달러로 0....",
+          "pubDate": "Wed, 02 Dec 2026 23:48:00 +0900"
         },
         {
-          "title": "美日 이달 나란히 금리 올릴 듯…앤캐리 청산 공포 재연되나",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04496886645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "description": "1일 니혼게이자이(닛케이)신문 등에 따르면 이날 오전 8시 30분 도쿄 외환시장에서 달러·엔 환율은 159.60~159.62엔으로 전날 오후 5시보다 0.02엔 내리는 데 그쳤다. 일본은행(BOJ)의 금리 인상 관측에도 미국의 추가 긴축...",
-          "pubDate": "Tue, 01 Dec 2026 18:52:00 +0900"
+          "title": "요즘 개미들은 안녕하신가?",
+          "source": "tongilnews.com",
+          "url": "http://www.tongilnews.com/news/articleView.html?idxno=218445",
+          "description": "환율 1,400원을 적용하면 약 490조 원에 달하는 천문학적인 규모이다. 대미 전략적 투자 2,000억 달러, 약 280조... 그런데도 정부는 관세 인하와 외환시장 안정장치 확보를 협상의 성과로 설명하고 있다. 관세를 무기로 투자...",
+          "pubDate": "Wed, 02 Dec 2026 22:16:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "12월 1일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. pinpointnews.co.kr, news.einfomax.co.kr, greened.kr 등에서 보도되었으며, 금리, 채권, 상승 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 3일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. kjdaily.com, kmib.co.kr, newsis.com 등에서 보도되었으며, 국고채, 금리, 일제히 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "금리 상승 국면 진입하나…KB금융·DB손해보험 투자전략 달라진다",
-          "source": "pinpointnews.co.kr",
-          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510169",
-          "description": "증시 강세가 채권금리 상승으로 이어지는 흐름은 주식과 채권의 자금 경쟁이 다시 커지고 있음을 보여준다. 향후 금리가 완만하게 움직이면 경기 회복 기대가 국내 증시에 우호적으로 작용할 수 있지만, 금리 상승 속도가...",
-          "pubDate": "Tue, 01 Dec 2026 19:00:00 +0900"
+          "title": "국고채 금리 일제히 상승…30년물 연 4% 돌파",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1796224617694143276",
+          "description": "간밤 미국 채권시장에서도 국채금리가 큰 폭으로 올랐다. 1일(현지시간) 미국 10년 만기 국채금리는 0.10%포인트 상승한 연 5.06%를 기록하며 5% 선을 다시 넘어섰다. 2년물 금리도 0.11%포인트 오른 연 4.85%로 2주...",
+          "pubDate": "Thu, 03 Dec 2026 00:18:00 +0900"
         },
         {
-          "title": "[채권-마감] 금리 상승…K-보너스 우려 등 반영",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4447496",
-          "description": "서울 채권시장은 장 초반 혼조세를 보였다. 미국 국채 금리가 베어 플래트닝 흐름을 보이면서 이를 추종한 것으로 보인다. 미 국채 2년 금리는 4.40bp 상승한 4.7620%, 10년 금리는 1.80bp 오른 4.9570%였다. 뉴욕 증시가...",
-          "pubDate": "Tue, 01 Dec 2026 18:42:00 +0900"
+          "title": "‘112만원 → 68만원’ 녹아내린 금… 강달러·금리인상에 밀렸다",
+          "source": "kmib.co.kr",
+          "url": "https://www.kmib.co.kr/article/20261202502416",
+          "description": "국채 금리가 오르면 채권에서 받을 수 있는 이자는 늘어난다. 반면 금 투자자가 거둘 수 있는 이자 수익은 ‘제로’(0)다. 달러도 강세를 보이고 있다. 투자할 때 받을 수 있는 이자가 더 높아질 것이라는 기대가...",
+          "pubDate": "Thu, 03 Dec 2026 00:13:00 +0900"
         },
         {
-          "title": "KB금융, 금리 상승기 채권 운용 무게추 이동...'매각'보다 '보유'",
-          "source": "greened.kr",
-          "url": "https://www.greened.kr/news/articleView.html?idxno=356063",
-          "description": "또 다른 금융권 관계자는 \"일반적으로 시장금리가 오르면 ��존 고정금리 채권의 가격이 하락하고 FVOCI 채권의 경우 이에 따른 평가손실이 기타포괄손익을 통해 자본에 반영된다\"며 \"반면 AC 채권은 시장가격...",
-          "pubDate": "Tue, 01 Dec 2026 18:05:00 +0900"
+          "title": "\"저PER이 가치투자? 오해다\"…워런 버핏의 '진짜 투자법'",
+          "source": "newsis.com",
+          "url": "https://www.newsis.com/view/NISX20261202_0003892732",
+          "description": "당시 채권 금리가 6%대였을 때 버핏은 PER 12배(수익률 약 8%) 수준인 2,500만 달러로 인수가를 낮춰 시즈캔디를 품었고, 훗��� \"시즈캔디를 인수하지 않았다면 코카콜라도 사지 않았을 것\"이라며 코카콜라로 110억 달러의...",
+          "pubDate": "Thu, 03 Dec 2026 00:00:00 +0900"
         },
         {
-          "title": "롤러코스피에서도 지켜낸 수익률… '2026 대한민국 펀드대상' 성료",
-          "source": "mt.co.kr",
-          "url": "https://www.mt.co.kr/stock/2026/12/01/2026120116021546132",
-          "description": "KCGI코리아모(채권)은 금리 상승이라는 채권 투자에 불리한 환경에서도 플러스 수익률을 거두며 중기채 펀드 중 상위권을 차지했다. 올해의 혁신ETF는 '1Q 코스닥150채권혼합50액티브'와 'RISE...",
-          "pubDate": "Tue, 01 Dec 2026 17:50:00 +0900"
+          "title": "뉴욕증시 프리뷰, AI주 랠리 힘빠지며 혼조…엔비디아·마벨·AMD↓",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261202001379",
+          "description": "채권 금리는 가격과 반대로 움직인다. 시장 참가자들은 연준이 오는 8~9일 연방공개시장위원회(FOMC) 정례회의에서 기준금리를 25bp(1bp=0.01%포인트) 인상할 것으로 보고 있다. 최근 시장에서는 연준이 내년에도...",
+          "pubDate": "Wed, 02 Dec 2026 23:28:00 +0900"
         },
         {
-          "title": "[단독] \"환금성 좋고 예금보다 짭짤\"…방망이 짧게 쥔 '채권 개미' 늘었...",
-          "source": "hankyung.com",
-          "url": "https://www.hankyung.com/article/2026120126961",
-          "description": "채권은 금리가 높을 때 사야 이자를 더 많이 받을 수 있어 통상 금리가 떨어지면 매수세가 잦아든다. 대표적 시장금리 지표인 3년 만기 국고채 금리는 지난 10월 연 3.8%로 올랐다가 지난달 말 연 3.6%대로 하락했다. 3년...",
-          "pubDate": "Tue, 01 Dec 2026 17:45:00 +0900"
+          "title": "하나은행장 후보에 강성묵…하나카드 대표엔 오정택",
+          "source": "newsroad.co.kr",
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=68834",
+          "description": "금리 상승에 따른 채권 운용손익 감소와 증시 거래대금 축소 등이 영향을 미쳤다. 강 후보가 은행장으로 이동하면서 하나은행은 디지털 전환과 자본시장 연계, 생산적 금융 확대라는 과제를 새롭게 맡게 됐다. 특히...",
+          "pubDate": "Wed, 02 Dec 2026 21:42:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "12월 1일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. it.chosun.com, newsis.com, kbanker.co.kr 등에서 보도되었으며, 보험사, 3분기, 173 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 3일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. topdaily.kr, smartbizn.com, smarttoday.co.kr 등에서 보도되었으며, 보험사, 킥스, 기본자본 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "기준 높였더니… 보험사, 고금리 물면서 자금조달 안간힘",
-          "source": "it.chosun.com",
-          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002291",
-          "description": "회사는 이번 발행으로 킥스 비율이 198.31%로 7.57%포인트 오를 것으로 예상한다. 한국예탁결제원 증권정보포털에 따르면 올해 보험사 후순위채는 3월 흥국화재(1000억원·연 5.5%)와 지난달 한화생명(7800억원·연 5.30%)이...",
-          "pubDate": "Tue, 01 Dec 2026 16:16:00 +0900"
+          "title": "[저PBR 밸류업] [흥국화재] 주주환원 여력은…준비금 적립·자본관리 관...",
+          "source": "topdaily.kr",
+          "url": "https://www.topdaily.kr/articles/113221",
+          "description": "반기 말 기준 PBR은 0.20배로 함께 명단에 오른 한화생명(0.27배)보다 낮았다. 지난달 말에는 0.23배로 소폭... 흥국화재의 올해 6월 말 지급여력(K-ICS, 킥스)비율은 경과조치 적용 후 201.5%로 감독당국 권고 수준인 130%를...",
+          "pubDate": "Wed, 02 Dec 2026 16:11:00 +0900"
         },
         {
-          "title": "보험업권, 증안펀드 증액 방향에 공감…출자 여력 살핀다",
-          "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261201_0003890183",
-          "description": "지급여력비율(K-ICS·킥스) 등 건전성 관리와 자본 운용 여건이 향후 출자 규모를 결정하는 변수가 될... 회사별로는 생명보험업권에서 삼성생명이 4400억원으로 가장 많았고 한화생명 1850억원, 교보생명 1650억원...",
-          "pubDate": "Tue, 01 Dec 2026 11:04:00 +0900"
+          "title": "킥스 방어 위해 5%대 채권 발행 늘리는 보험사···기본자본 규제 앞두...",
+          "source": "smartbizn.com",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=161296",
+          "description": "KB손보는 이번 발행으로 킥스 비율이 7.57%포인트 상승한 198.31%가 될 것으로 내다봤다. 한국예탁결제원 증권정보포털 집계 기준 올해 보험사 후순위채 발행액은 3월 흥국화재(1000억원·연 5.5%)와 지난달 한화생명...",
+          "pubDate": "Wed, 02 Dec 2026 15:44:00 +0900"
         },
         {
-          "title": "[대한금융DB] 2026년 3분기 보험사 기본자본 및 지급여력비율 현황",
-          "source": "kbanker.co.kr",
-          "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226578",
-          "description": "국내 생명보험 21개사와 손해보험 15개사의 기본자본비율과 지급여력(K-ICS·킥스)비율을 종합했다.... 한화생명(50.1%)도 규제치에 근접했다. 손보사 중에서는 흥국화재(29.6%), 롯데손해보험(-24.1%) 등이 규제치를...",
-          "pubDate": "Tue, 01 Dec 2026 10:52:00 +0900"
+          "title": "[2027 보험사 자본②] 기본자본마저 줄어들라…장고하는 보험사들",
+          "source": "smarttoday.co.kr",
+          "url": "https://www.smarttoday.co.kr/ko-kr/articles/114252",
+          "description": "올해 6월 말 56.8%였던 한화생명의 기본자본 킥스 비율은 3분기 말 50.1%까지 낮아진 것으로 알려졌다. 내년 도입되는 ���제 기준과 불과 0.1%p 차이다. 앞서 한화생명은 지난달 7800억원 규모의 후순위채를 발행했다. 적지 않은...",
+          "pubDate": "Wed, 02 Dec 2026 14:56:00 +0900"
         },
         {
-          "title": "생보사 기본자본비율 22곳 중 20곳 하락…대형사도 기준선 미달",
-          "source": "raonnews.com",
-          "url": "https://www.raonnews.com/news/article.html?no=63215",
-          "description": "농협생명 49.4%로 기준선 미달…한화생명은 50.1% 턱걸이 금리 상승·환율 하락에 자본 감소…80% 미달... 비율이 0%를 밑도는 회사는 KDB생명과 함께 두 곳이 됐다. 기본자본 지급여력비율(K-ICS·킥스)은 가용자본...",
-          "pubDate": "Tue, 01 Dec 2026 08:24:00 +0900"
+          "title": "[단독] 석 달 새 보험사 '기본자본' 29조 증발…'200% 킥스' 착시 뒤에 숨...",
+          "source": "newsquest.co.kr",
+          "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=306354",
+          "description": "대표적인 사례인 한화생명은 3분기 킥스비율이 168.0%에서 173.2%로 5.2%p 상승했지만, 기본자본은 1조3787억원 줄며 기본자본비율이 56.8%에서 50.1%로 턱밑까지 떨어졌다. 금리 상승에 따른 회계상 자본 분류 방식도...",
+          "pubDate": "Wed, 02 Dec 2026 11:24:00 +0900"
         },
         {
-          "title": "한화생명, 3분기 킥스비율 173.2% 확정…잠정치보다 2.2%p↑",
-          "source": "popcornnews.net",
-          "url": "http://www.popcornnews.net/news/articleView.html?idxno=142127",
-          "description": "한화생명의 9월 말 지급여력(K-ICS·킥스)비율이 173.2%로 확정됐다. 지난 12일 실적발표에서 제시한 잠정치 171.0%보다 2.2%포인트 높다. 전 분기보다 손실에 대비해 쌓아야 하는 요구자본이 줄면서 지급여력비율이...",
-          "pubDate": "Mon, 30 Nov 2026 16:16:00 +0900"
+          "title": "'라스트맨 스탠딩' 카카오페이손보, 역대 최대매출 경신…적자폭 축소",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20261202000150",
+          "description": "보험금 지급 여력을 나타내는 카카오페이손보 지급여력(K-ICS·킥스)비율은 9월 말 기준 192.48%로 금융당국... 지난해 캐롯손해보험이 한화손해보험에 흡수합병되고 최근 교보라이프플래닛생명도 교보생명과 합병을...",
+          "pubDate": "Wed, 02 Dec 2026 10:39:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "12월 1일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. segye.com, econovill.com, kbsm.net 등에서 보도되었으며, 72, 증시, 위기감 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 3일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. jemin.com, jnilbo.com, radiokorea.com 등에서 보도되었으며, 반도체, 마이크론, 생산기지 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "증시 위기감 최고조… 투매 수준 ‘목표주가 하향’",
-          "source": "segye.com",
-          "url": "https://www.segye.com/newsView/20261201516324?OutUrl=naver",
-          "description": "국내 반도체 ‘투톱’인 삼성전자와 SK하이닉스의 목표주가 하향 리포트도 각 5건, 6건 나왔다. 김정식 연세대 명예교수(경제학)는 “우리나라 경제 전반을 봤을 때 내년에도 반도체 이외의 다른 산업 전망은...",
-          "pubDate": "Tue, 01 Dec 2026 20:32:00 +0900"
+          "title": "마이크론, 생산기지 확충에 승부수…월가 2027년 투자액 550억 달러 전망",
+          "source": "jemin.com",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=849481",
+          "description": "사진=마이크론 CI 미국 메모리 반도체 제조사 마이크론 테크놀로지가 인공지능(AI) 산업의 급격한 성장에... 삼성전자와 SK하이닉스 등 주요 제조사들이 첨단 메모리 시장에서 경쟁하는 상황에서 마이크론의 생산능력...",
+          "pubDate": "Thu, 03 Dec 2026 01:52:00 +0900"
         },
         {
-          "title": "전남광주특별시, 반도체 용수 30만톤 공급 추진",
-          "source": "econovill.com",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=759093",
-          "description": "지난 10월 6일 민형배 전남광주통합특별시장이 삼성전자 평택캠퍼스를 방문했을 당시 삼성전자는 반도체 산업단지 조성을 위한 핵심 요구사항 중 하나로 하수재이용시설 구축을 제시했다. 사업비는 총 7200억원이다....",
-          "pubDate": "Tue, 01 Dec 2026 20:26:00 +0900"
+          "title": "'삼성 자회사 반도체 기술 유출' 가담 대형 로펌 대표변호사 구속",
+          "source": "jnilbo.com",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089252",
+          "description": "김 변호사는 전직 삼성전자 직원인 김모씨가 반도체 세정 장비 제조업체 세메스에서 웨이퍼 이송 장치(OHT) 설계도면 등 회사 기밀 자료를 유출하는 과정에 가담한 혐의를 받는다. 김 변호사는 김씨와 함께 반도체 회사...",
+          "pubDate": "Thu, 03 Dec 2026 01:25:00 +0900"
         },
         {
-          "title": "대기업 K자형 양극화 심화…고성장 24개사가 영업익 72%",
-          "source": "kbsm.net",
-          "url": "https://www.kbsm.net/news/view.php?idx=543999",
-          "description": "업종별로는 반도체 2개사(삼성전자·SK하이닉스)의 매출이 150.1%, 영업이익이 863.9%, 시가총액이 483.2% 증가하며 성장세를 이끌었다.반면 내수 및 전통 산업군에 속하는 건설·건자재(17개사), 기계·설비...",
-          "pubDate": "Tue, 01 Dec 2026 20:16:00 +0900"
+          "title": "12월2일 모닝뉴스 헤드라인",
+          "source": "radiokorea.com",
+          "url": "https://www.radiokorea.com/news/article.php?uid=511318",
+          "description": "젠슨 황 엔비디아 CEO가 어제 연방하원 청문회에서 자사의 반도체 일부가 중국으로 우회 반출됐다는 사실을... 삼성중공업이 텍사스주 내륙의 한 강위에 둥둥뜨는 부유식 데이터센터 2기를 배치하기위해 설계를...",
+          "pubDate": "Thu, 03 Dec 2026 00:50:00 +0900"
         },
         {
-          "title": "[통하는 충남] 항공정비 7개사 논산 유치…국방수도 ‘날개’",
-          "source": "kukinews.com",
-          "url": "https://www.kukinews.com/article/view/kuk202612010244",
-          "description": "22개 기업은 대기업 1개사와 중견기업 5개사, 중소기업 16개사 등이며, 분야별 기업 및 투자금은 △반도체... 이어 지난달 12일 삼성전자 온양캠퍼스 고대역폭메모리(HBM) 신규 제조 시설 착공을 거론하며 “충남은...",
-          "pubDate": "Tue, 01 Dec 2026 20:14:00 +0900"
+          "title": "“기존 장비 수리·유지 보수까지 규제” 美, 中 반도체 산업 명줄 끊기...",
+          "source": "chosun.com",
+          "url": "https://www.chosun.com/economy/tech_it/2026/12/03/EAPUE7XWVZCG5MCPINE4FFGR54/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "description": "美 의회 ‘매치법’ 초당적 추진 삼성·하이닉스 반사이익 볼 듯 미 의회가 이달 중국 반도체 산업을 겨냥한 ‘매치법(MATCH Act)’을 국방수권법(NDAA)에 포함해 처리하는 것을 추진하면서 전 세계 반도체 업계가...",
+          "pubDate": "Thu, 03 Dec 2026 00:35:00 +0900"
         },
         {
-          "title": "대한민국 벤처기업 4만2000개 시대…매출 1000억원 이상 벤처 1031개사, ...",
-          "source": "aitimes.kr",
-          "url": "https://www.aitimes.kr/news/articleView.html?idxno=42981",
-          "description": "총매출액은 전년 대비 22조원 증가한 280조원으로, 국내 주요 기업집단과 단순 비교하면 삼성(357조원)... 태양광·반도체 습식 공정 장비 국산화 및 반도체 유리기판 패키징 기술 개발에 기여한 신재호 에스이에이...",
-          "pubDate": "Tue, 01 Dec 2026 20:10:00 +0900"
+          "title": "현대차그룹 등 11개 기업·기업인, ‘암참 어워즈’ 수상",
+          "source": "chosun.com",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/03/KWAX3ITW7ZAWBOPMUSSOX2A2EQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "description": "KKR은 삼성SDS와 파트너십을 체결하고 SK와 신재생에너지 합작 법인 설립을 추진하는 등 국내 투자를 확대한... SK그룹은 엔비디아와 차세대 반도체 기술 협력 및 AWS와의 인공지능(AI) 인프라 구축 성과를 인정받았다....",
+          "pubDate": "Thu, 03 Dec 2026 00:34:00 +0900"
         }
       ]
     }

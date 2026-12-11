@@ -1,97 +1,111 @@
 {
-  "updatedAt": "2026-12-10T11:07:54.065Z",
+  "updatedAt": "2026-12-11T11:56:30.529Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "12월 10일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. industrynews.co.kr, polinews.co.kr, kbmaeil.com 등에서 보도되었으며, 마감, 5351, BNK부산은행 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 11일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. hansbiz.co.kr, newsroad.co.kr, betanews.net 등에서 보도되었으며, 긴축, 우려, AI 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "BNK부산은행, 요동치는 환율에 수출입 기업 대응력 높인다",
-          "source": "industrynews.co.kr",
-          "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91286",
-          "description": "환율 변동이 수출입 기업의 수익성과 자금 운용에 직접적인 영향을 미치는 만큼 외환시장 변화에 대한 선제적 대응의 중요성도 커지고 있다. 부산은행 관계자는 \"대내외 경제 불확실성이 지속되는 상황에서 수출입...",
-          "pubDate": "Thu, 10 Dec 2026 19:32:00 +0900"
+          "title": "[마감] 얼어붙은 증시 뚫었다…엔키화이트햇, 상장 첫날 239%↑",
+          "source": "hansbiz.co.kr",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893308",
+          "description": "오펜시브 보안 기업으로 도약하고 지속적인 실적 성장과 주주가치 제고에 최선을 다하겠다\"고 말했다. 서울 외환시장에서 원·달러 환율은 오후 3시30분 기준 전 거래일보다 6.5원 오른 1327.7원을 기록했다.",
+          "pubDate": "Fri, 11 Dec 2026 20:48:00 +0900"
         },
         {
-          "title": "[마감시황] 코스피, 美 반도체주 강세에 5351.09 마감…외국인 5거래일 ...",
-          "source": "polinews.co.kr",
-          "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750460",
-          "description": "서울 외환시장에서 원·달러 환율은 오후 3시30분 기준 전 거래일보다 1.3원 오른 1321.2원을 기록했다. 미국의 기준금리 인상으로 한미 금리차가 상단 기준 1.00%포인트까지 확대된 가운데 외국인의 국내 주식...",
-          "pubDate": "Thu, 10 Dec 2026 19:30:00 +0900"
+          "title": "미 긴축 우려·AI 경계감에 위험회피 확산…외국인 국내 증시자금 152억...",
+          "source": "newsroad.co.kr",
+          "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69413",
+          "description": "다만 국내 경제의 성장 전망과 경상수지 흑자 확대에 따른 달러 매도세가 유입되면서 원/달러 환율은 하락했다. 한국은행이 11일 발표한 '2026년 11월 이후 국제금융·외환시장 동향'에 따르면 지난 11월 중...",
+          "pubDate": "Fri, 11 Dec 2026 20:20:00 +0900"
         },
         {
-          "title": "코스피 5351 마감…반도체 강세에 5300선 회복",
-          "source": "kbmaeil.com",
-          "url": "https://www.kbmaeil.com/article/20261210500732",
-          "description": "15포인트(1.26%) 오른 733.78에 마감했다. 외국인과 기관이 각각 444억원, 508억원을 순매수했다. 서울 외환시장에서 원·달러 ��율은 오후 3시 30분 기준 전 거래일보다 1.3원 오른 1321.2원이었다.",
-          "pubDate": "Thu, 10 Dec 2026 19:18:00 +0900"
+          "title": "코스피 5% 급락 '검은 금요일'…원·달러 환율 1327.7원으로 상승",
+          "source": "betanews.net",
+          "url": "https://www.betanews.net/article/view/beta202612110134",
+          "description": "11일 서울 외환시장에서 원·달러 환율의 주간 거래 종가(오후 3시 30분 기준)는 1327.7원으로 전 거래일보다 6.5원 올랐다. 이날 환율은 1334원에 출발해 오전 한때 1335.3원까지 상승했다. 이후 오름폭을 줄이며 1320원대...",
+          "pubDate": "Fri, 11 Dec 2026 19:34:00 +0900"
         },
         {
-          "title": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449039",
-          "description": "10일 서울 외환시장에서 달러-원 환율은 오후 3시30분 현재 전장 대비 1.30원 오른 1,321.20원에 거래됐다. 이날 달러-원은 1,320.50원에 출발했다. 간밤 미국 연방공개시장위원회(FOMC) 정례회의에서 기준금리는 시장의...",
-          "pubDate": "Thu, 10 Dec 2026 18:46:00 +0900"
+          "title": "美 추가 긴축 신호에 엔화 가치 4개월 만 최저...日당국 \"필요시 주저없...",
+          "source": "betanews.net",
+          "url": "https://www.betanews.net/article/view/beta202612110137",
+          "description": "11일 니혼게이자이신문(닛케이) 등에 따르면 도쿄 외환시장에서 엔·달러 환율은 한때 달러당 161.72엔에 거래돼 약 4개월만에 엔화 가치가 최저 수준을 기록했다. 전날 발표된 미국의 11월 소비자물가지수(CPI)가 엔화...",
+          "pubDate": "Fri, 11 Dec 2026 19:26:00 +0900"
         },
         {
-          "title": "BNK부산은행, 부울경 수출입 기업 대상 환율 전망 세미나",
-          "source": "newslock.co.kr",
-          "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142301",
-          "description": "BNK부산은행이 대외 불확실성이 커지는 외환시장 환경 속에서 부산·울산·경남 지역 수출입 기업의 환리스크... 가운데 '2027년 환율 및 글로벌 경제 전망 세미나'를 열었다고 10일 밝혔다. 이번 행사는 미국 통상정책을...",
-          "pubDate": "Thu, 10 Dec 2026 18:16:00 +0900"
+          "title": "뉴욕증시 프리뷰, AI 자금 조달 우려·연준 추가 긴축 전망에 선물 일제...",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261211001067",
+          "description": "외환시장에서는 일본 당국이 과도한 환율 변동에 대해 재차 경고하고 나섰다. 미무라 아쓰시 일본 재무성 재무관은 시장이 대체로 예상됐던 소식에 과잉 반응하고 있다는 인상을 받고 있다며 과도한 움직임은...",
+          "pubDate": "Fri, 11 Dec 2026 19:22:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "12월 10일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. edaily.co.kr, news.einfomax.co.kr, fnnews.com 등에서 보도되었으며, 금리, 인상, 채권 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 11일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. kfenews.co.kr, dailybrief.co.kr, edaily.co.kr 등에서 보도되었으며, 기획, 개인, 채권투자 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
+          "title": "[기획] 개인 채권투자 확대…은행채·특수채 선호",
+          "source": "kfenews.co.kr",
+          "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669877",
+          "description": "기준금리 인상에도 장기 국고채 금리가 하락하면서 채권을 찾는 개인 자금이 이어진 것으로 풀이된다. 사진=생성형AI 한국금융경제신문=박상민 기자 | 올해 개인 투자자의 장외채권 순매수액이 지난해 연간...",
+          "pubDate": "Fri, 11 Dec 2026 19:34:00 +0900"
+        },
+        {
+          "title": "현대차증권, 기관주의 및 과징금·과태료 17억...임직원 16명 제재",
+          "source": "dailybrief.co.kr",
+          "url": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7575",
+          "description": "현대차증권은 2022년 하반기 채권금리가 오르면서 보유 채권과 CP 가격이 떨어지자 일부 고객의 신탁재산에 편입된 자산을 고가에 팔고, 다른 고객의 신탁재산으로 이를 고가에 사들이는 연계거래를 했다. 시장가격에...",
+          "pubDate": "Fri, 11 Dec 2026 19:28:00 +0900"
+        },
+        {
+          "title": "[마켓인]북클로징에도 회사채로 몰린 돈…연초효과 앞당긴 크레딧 강세",
           "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=04523126645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "description": "올해 금리 인상기에 채권 비중을 줄였던 기관투자자들이 금리 인상 종료를 기점으로 본격적인 채권 매수에 나설 것이라는 기대감이 내년 회사채 시장 강세 전망의 배경이다. 최근 시장금리는 하락세를 보이고 있다....",
-          "pubDate": "Thu, 10 Dec 2026 19:58:00 +0900"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03991766645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+          "description": "SK(AA+)는 3��물 수요예측에서 모집액의 12배가 넘는 주문을 받아 개별민평금리(민간 채권평가사가 산정한 개별 기업의 채권 금리)보다 9bp 낮은 금리로 발행 조건을 정했다. 한국금융지주(AA-)도 수요예측에서 2·3년물...",
+          "pubDate": "Fri, 11 Dec 2026 19:14:00 +0900"
         },
         {
-          "title": "[채권-마감] 코스피 상승·강세 되돌림…10년 선물 20틱↓",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449043",
-          "description": "전거래일 채권시장이 호주 금리 하락세에 동조하며 다소 큰 폭으로 강세를 보인 데 따른 되돌림이 일부 나타났다. 뉴욕증시가 막판 상승세로 돌아서고 국내증시가 강세로 출발하면서 위험선호 분위기가 짙었다....",
-          "pubDate": "Thu, 10 Dec 2026 18:58:00 +0900"
+          "title": "블랙록 \"AI 인프라 경쟁 지나, 이제 수익성 증명 국면\"",
+          "source": "joongangenews.com",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570656",
+          "description": "미국 하이일드 채권 금리는 8~9%이고, 일본 국채도 달러로 환헤지하면 수익률이 7%를 넘는다는 것이다. 사이갈 총괄은 일본 국채가 하이일드 채권과 같은 수익률 구간에 놓인 것은 처음 본다고 했다. 그는 \"이제 중요한...",
+          "pubDate": "Fri, 11 Dec 2026 17:22:00 +0900"
         },
         {
-          "title": "하반기 66억달러 담은 美채권개미… 금리인상 기류에 주춤",
-          "source": "fnnews.com",
-          "url": "https://www.fnnews.com/news/202612101830125325",
-          "description": "통상 시장금리가 오르면 채권 가격은 하락하지만 이를 오히려 매수기회로 삼았던 셈이다. 하지만 예상보다 미국의 긴축 기조가 길어지면서 투자 열기가 약화되고 있다. 지난 7~10월 6341만달러였던 미국 채권 일평균...",
-          "pubDate": "Thu, 10 Dec 2026 18:31:00 +0900"
-        },
-        {
-          "title": "국고채 금리 대체로 상승…美 금리 인상·국내 증시 강세 영향",
-          "source": "cbci.co.kr",
-          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635251",
-          "description": "국내 주식시장의 강세도 채권 금리 상승 압력을 키웠다. 이날 코스피와 코스닥 지수는 각각 1.7%, 1.3% 올랐다. 다음 주 화요일로 예정된 국채선물 월물 교체(롤오버)를 앞두고 채권시장의 변동성이 이어질...",
-          "pubDate": "Thu, 10 Dec 2026 18:24:00 +0900"
-        },
-        {
-          "title": "우정사업본부, 3조2000억원 채권 신탁 운용…증권사 8곳 참여",
-          "source": "econovill.com",
-          "url": "https://www.econovill.com/news/articleView.html?idxno=760405",
-          "description": "이 같은 수요 확대가 최근 관련 채권의 발행금리를 직간접적으로 낮추는 요인으로 작용했을 가능성도 제기된다. 다만 자금이 은행채와 CP 등 특정 상품에만 집중되지는 않을 것이라는 예상도 나온다. 채권시장에서는...",
-          "pubDate": "Thu, 10 Dec 2026 18:04:00 +0900"
+          "title": "'셀 코리아' 6개월째...원화 강세에도 외인 탈출",
+          "source": "00news.co.kr",
+          "url": "http://www.00news.co.kr/news/articleView.html?idxno=108812",
+          "description": "01%포인트)로 전월(18bp)과 비슷했고 외평채 신용부도스와프(CDS) 프리미엄은 23bp로 1bp 내렸다. 중장기 차입 가산금리는 국책은행 채권 발행이 늘면서 58bp에서 34bp로 크게 낮아졌다.",
+          "pubDate": "Fri, 11 Dec 2026 17:18:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "12월 10일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. weeklytoday.com, ntoday.co.kr, thetracker.co.kr 등에서 보도되었으며, 214, 보험사, 가용자본 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 11일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. insight.co.kr, startuptoday.co.kr, weeklytoday.com 등에서 보도되었으며, 보험사, 214, 킥스 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
+        {
+          "title": "보험사 킥스 2분기 연속 하락...삼성·한화 웃고 롯데손보 울었다",
+          "source": "insight.co.kr",
+          "url": "https://www.insight.co.kr/news/585772",
+          "description": "개별 보험사별로는 삼성생명과 한화생명의 지급여력비율이 개선된 반면 롯데손해보험은 하락 폭이 두드러졌다.지난 10일 금융감독원에 따르면 올해 9월 말 기준 보험회사의 경과조치 적용 후 킥스 비율은 214.9%로...",
+          "pubDate": "Fri, 11 Dec 2026 16:28:00 +0900"
+        },
+        {
+          "title": "[분석] 보험사 곳간 분기만에 27조 줄었다…연말 배당 괜찮을까",
+          "source": "startuptoday.co.kr",
+          "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821607",
+          "description": "현대해상(210.4%)과 한화손해보험(231.1%), 한화생명(173.2%)도 3분기 말 기준 전분기 대비 킥스 비율이 개선됐다. 다만 이들 보험사는 해약환급금준비금 적립에 따른 배당가능이익 부족으로 주주환원에 어려움을 겪고 있다....",
+          "pubDate": "Thu, 10 Dec 2026 22:00:00 +0900"
+        },
         {
           "title": "[위클리오늘] 보험사 킥스 214.9%, 2분기 연속 하락···가용자본 27조3...",
           "source": "weeklytoday.com",
           "url": "http://www.weeklytoday.com/news/articleView.html?idxno=805252",
-          "description": "지급여력비율(킥스)은 214.9%로 전분기 대비 0.3%p 하락하며 두 분기 연속 내림세를 보였다. 3분기 주가... DB손해보험(212.0%)과 한화생명(173.2%)은 각각 7.7%p, 5.2%p 올랐고 삼성생명(209.2%)과 현대해상(210.4%)도 소폭...",
+          "description": "지급여력비율(킥스)은 214.9%로 전분기 대비 0.3%p 하락하며 두 분기 연속 내림세를 ��였다. 3분기 주가... DB손해보험(212.0%)과 한화생명(173.2%)은 각각 7.7%p, 5.2%p 올랐고 삼성생명(209.2%)과 현대해상(210.4%)도 소폭...",
           "pubDate": "Thu, 10 Dec 2026 17:32:00 +0900"
         },
         {
@@ -107,61 +121,47 @@
           "url": "https://thetracker.co.kr/View.aspx?No=4352495",
           "description": "9월 말 킥스비율은 171.7%로 전분기보다 33.6%p 낮아졌다. 롯데손해보험도 152.5%로 9.4%p 하락했다. 반면 하나손해보험은 194.1%로 41.9%p 상승했다. 대형사 중에서는 삼성생명·한화생명·DB손해보험·현대해상...",
           "pubDate": "Thu, 10 Dec 2026 16:11:00 +0900"
-        },
-        {
-          "title": "산은 16년 숙제 털고, 기은 종합생보사로…27조 합병 셈법",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03588326645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "description": "KDB생명의 지난 9월 말 경과조치 적용 전 지급여력비율(K-ICS·킥스)은 71.8%로 금융당국 권고 수준인 130%를... 삼성생명·한화생명·교보생명 등 대형 3사의 지배력이 강하고 회사별 순위와 점유율도 비교적 고착돼...",
-          "pubDate": "Thu, 10 Dec 2026 16:00:00 +0900"
-        },
-        {
-          "title": "생보, 지급여력 다섯 중 넷 ‘뒷걸음’… 오른 곳은 삼성·한화·하나·...",
-          "source": "dt.co.kr",
-          "url": "https://www.dt.co.kr/article/12100020?ref=naver",
-          "description": "금융감독원이 10일 발표한 '9월 말 보험회사 지급여력비율 현황'에 따르면 생보사 22곳 가운데 18곳의 킥스 비율이 6월말보다 낮아졌다. 비율이 오른 곳은 라이나생명이 357.3%로 7.9%포인트(p) 상승했다. 이어 한화생명...",
-          "pubDate": "Thu, 10 Dec 2026 14:43:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "12월 10일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. jnilbo.com, the-today.com, newscj.com 등에서 보도되었으며, 2030년, 6월, 웨이퍼 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 11일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. kjdaily.com, news.sbs.co.kr, pinpointnews.co.kr 등에서 보도되었으며, 코스피, AI, 28 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "2030년 6월 첫 웨이퍼…호남 반도체, 초기 용수는 댐에서",
-          "source": "jnilbo.com",
-          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000092144",
-          "description": "호남권 반도체 클러스터의 첫 웨이퍼 생산 목표는 2030년 6월이다. 전남광주통합특별시가 추진하는 하루... 삼성전자와 SK하이닉스는 지난 10~11월 하루 총 30만1500톤 규모의 하수재이용수 수요의향서를 제출했다. 사업은...",
-          "pubDate": "Thu, 10 Dec 2026 20:00:00 +0900"
+          "title": "삼성전자·SK하이닉스 거래대금 6.4조…28.7% 감소",
+          "source": "kjdaily.com",
+          "url": "http://www.kjdaily.com/article.php?aid=1796989733695183276",
+          "description": "다만 삼성전자우와 한미반도체는 주가 하락에도 거래 규모가 확대됐다. 4위 삼성전자우의 거래대금은 7천25억원으로 전 거래일보다 17.1% 증가했다. 정규장 주가는 6.87% 하락했다. 5위 삼성전기의 거래대금은...",
+          "pubDate": "Fri, 11 Dec 2026 20:50:00 +0900"
         },
         {
-          "title": "[NZSI INDEX] 2026년 12월9일… 코스피 5,260선 하락, 미국 증시 혼조세, ...",
-          "source": "the-today.com",
-          "url": "https://www.the-today.com/news/articleView.html?idxno=94906",
-          "description": "삼성전자는 2.46% 하락한 18만2,400원, SK하이닉스는 3.23% 내린 122만9천원으로 마감했다. 외국인은... 반도체 산업에 대한 투자 집중도가 높은 한국 증시가 글로벌 AI 산업의 불확실성과 외국인 수급 변화에...",
-          "pubDate": "Thu, 10 Dec 2026 19:58:00 +0900"
+          "title": "코스피 전 업종이 하락했다…외국인 투매에 도로 5천피",
+          "source": "news.sbs.co.kr",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889385&plink=ORI&cooper=NAVER",
+          "description": "삼성전자는 6% 가까이, SK하이닉스도 8% 넘게 떨어졌습니다. 세계 최대 반도체 위탁생산 업체 TSMC가 있는 타이완 증시가 5% 넘게, 반도체 장비 기업이 많은 일본 증시도 3% 넘게 빠지면서 아시아 주요 증시가 같이...",
+          "pubDate": "Fri, 11 Dec 2026 20:37:00 +0900"
         },
         {
-          "title": "국산 NPU 실전 투입 늘린다… 리벨리온, 공공 AI 시장 정조준",
-          "source": "newscj.com",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3456552",
-          "description": "국내 인공지능(AI) 반도체 설계기업(팹리스) 리벨리온이 SK텔레콤, LG전자에 이어 한국전력공사 등... 아톰맥��는 삼성전자 5나노 공정에서 만들며 64GB 그래픽 D램(GDDR6)을 탑재했다. 2세대 추론 서버 '리벨100'에는...",
-          "pubDate": "Thu, 10 Dec 2026 19:46:00 +0900"
+          "title": "삼성자산운용, 반도체 특별배당 반영...커버드콜 ETF 분배금 확대",
+          "source": "pinpointnews.co.kr",
+          "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513552",
+          "description": "삼성자산운용은 'KODEX 200타겟위클리커버드콜' ETF가 삼성전자와 SK��이닉스의 특별배당을 분배 재원에 반영한 결과 12월 월중 분배율이 2%(12월10일 종가 기준)수준까지 상승했다고 11일 밝혔다. 사진=삼성자산운용...",
+          "pubDate": "Fri, 11 Dec 2026 20:36:00 +0900"
         },
         {
-          "title": "AI가 클라우드의 새 슈퍼유저… AWS, 인프라 주도권 잡는다",
-          "source": "newscj.com",
-          "url": "https://www.newscj.com/news/articleView.html?idxno=3456546",
-          "description": "데이터센터 건설 방식부터 반도체, 데이터 관리, AI 모델, 보안에 이르기까지 손대지 않는 분야가 없다.... 삼성전자는 AWS의 '베드락 에이전트코어'를 활용해 정보기술(IT) 시스템 운영용 에이전트 20여개를 구축했다....",
-          "pubDate": "Thu, 10 Dec 2026 19:34:00 +0900"
+          "title": "또 '검은 금요일'‥AI 센터 '돈 가뭄'에 휘청",
+          "source": "imnews.imbc.com",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6872826_37004.html",
+          "description": "삼성전자가 5.89%, SK하이닉스가 8.12% 떨어졌고, 보험과 의료, 기계·장비까지 업종 전반이 큰 폭으로... 반도체 비중이 큰 아시아 증시가 일제히 흔들렸는데, 대만은 우리처럼 5% 넘게, 일본도 4% 가까이 빠졌습니다. 미...",
+          "pubDate": "Fri, 11 Dec 2026 20:28:00 +0900"
         },
         {
-          "title": "한·체코, 두코바니 원전 '2029년 착공' 재확인…매월 사업 점검",
-          "source": "pointdaily.co.kr",
-          "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329603",
-          "description": "이날 열린 입찰 사전설명회에는 주관사 자격을 갖춘 현대건설과 삼성물산, 대우건설 등이 참석한 것으로... 아울러 첨단로봇·미래차·배터리 등 3대 첨단산업 협력센터 구축과 공동 연구개발 사업을 추진하고 반도체...",
-          "pubDate": "Thu, 10 Dec 2026 19:30:00 +0900"
+          "title": "'AI 자금난 우려' 코스피 강타…5%대 하락",
+          "source": "yonhapnewstv.co.kr",
+          "url": "http://www.yonhapnewstv.co.kr/news/MYH20261211201617zqJ",
+          "description": "국내 반도체 대장주인 삼성전자와 SK하이닉스는 종일 약세였습니다. 삼성전자는 5%대 떨어져 17만원 대에서 마감했고, SK하이닉스는 8%대 급락해 116만원 대까지 주저앉았습니다. 수급별로는 특히 외국인의 매도세가...",
+          "pubDate": "Fri, 11 Dec 2026 20:17:00 +0900"
         }
       ]
     }

@@ -1,92 +1,99 @@
 {
-  "updatedAt": "2026-12-23T03:08:52.410Z",
+  "updatedAt": "2026-12-24T03:01:23.621Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "12월 23일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. jemin.com, bizwnews.com, news.einfomax.co.kr 등에서 보도되었으며, 코스피, 300선, 돌파 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 24일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. ggilbo.com, news.einfomax.co.kr, businesskorea.co.kr 등에서 보도되었으며, 12월, 24일, 환율 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "코스피 5,300선 돌파…외국인 13거래일 매도 행진 끊고 반도체株 반등",
-          "source": "jemin.com",
-          "url": "https://www.jemin.com/news/articleView.html?idxno=854478",
-          "description": "외환시장에서는 원화 가치가 소폭 강세를 나타냈다. 원·달러 환율은 전일보다 1.40원 낮아진 1,337.10원에 거래됐다. 외국인 자금의 국내 주식시장 유입과 환율 움직임의 지속 여부도 주요 관전 요소로 꼽힌다. 앞서...",
-          "pubDate": "Wed, 23 Dec 2026 11:36:00 +0900"
+          "title": "[오늘 금시세] 12월 24일 순금 1돈 얼마?",
+          "source": "ggilbo.com",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201562",
+          "description": "한편 원/달러 환율은 이날 오전 9시 40분 서울 외환시장에서 1334.5원에 거래됐다. 미국과 중국이 내년 1월 종료를 앞둔 무역휴전 조치를 6개월 더 유지하기로 하면서 양국의 통상 갈등이 다시 고조될 가능성은...",
+          "pubDate": "Thu, 24 Dec 2026 11:14:00 +0900"
         },
         {
-          "title": "해외 ETF 분배금에 흔들린 원화…연말 환율 변수 된 한국 주식",
-          "source": "bizwnews.com",
-          "url": "http://www.bizwnews.com/news/articleView.html?idxno=156205",
-          "description": "통상 해외 투자자가 국내 주식을 매도하고 확보한 원화를 달러로 환전해 해외로 송금할 경우 외환시장에서 달러 매수 수요가 늘어난다. 특히 특정 시기에 대규모 환전 수요가 집중될 경우 단기적으로 원·달러 환율의...",
-          "pubDate": "Wed, 23 Dec 2026 11:32:00 +0900"
-        },
-        {
-          "title": "[외환] 코스피 상승세 속 보합권…1,330원 후반대 유지",
+          "title": "[외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어",
           "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451030",
-          "description": "23일 서울 외환시장에서 달러-원 환율은 오전 9시 14분 현재 전장 대비 0.40원 내린 1,338.90원에 거래됐다. 1,337.10원으로 출발한 달러-원은 1,338원 부근 흐름을 유지했다. 국내 증시가 예상 밖 강세를 보이며 원화에...",
-          "pubDate": "Wed, 23 Dec 2026 11:26:00 +0900"
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451201",
+          "description": "서울외환시장에서 오전 9시 이전 마(MAR, 시장평균환율) 호가는 '파(0)' 수준을 나타냈다. 24일 복수의 중개사에 따르면 서울외환시장의 달러-원 스팟 마 가격은 '파'에 거래됐다. 차액결제선물환(NDF) 픽싱 포지션은...",
+          "pubDate": "Thu, 24 Dec 2026 11:04:00 +0900"
         },
         {
-          "title": "[올댓차이나] 위안화 기준치 1달러=6.7081위안…0.031% 절하",
+          "title": "[개장 시황] 성탄절 전야 '산타랠리' 불씨…코스피 5260~5270선 강세, 외...",
+          "source": "businesskorea.co.kr",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284610",
+          "description": "원/달러 환율, 1330원대 후반 출발, 제한적 박스권 이날 오전 9시 서울 외환시장에서 원·달러 환율��� 전 거래일 주간거래 종가 대비 소폭(1.2원) 내린 1,337.7원을 기록했다. 역외 차액결제선물환(NDF) 시장에서도 1...",
+          "pubDate": "Thu, 24 Dec 2026 11:04:00 +0900"
+        },
+        {
+          "title": "[올댓차이나] 위안화 기준치 1달러=6.7040위안…0.061% 절상",
           "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261223_0003920971",
-          "description": "상하이 외환시장에서 오전 10시22분(한국시간 11시22분) 시점에 위안화는 달러에 대해 1달러=6.70482~6.70488위안, 엔화에 대해선 100엔=4.14774~4.14777위안으로 거래됐다. 앞서 위안화 환율은 23일 새벽 달러에...",
-          "pubDate": "Wed, 23 Dec 2026 11:25:00 +0900"
+          "url": "https://www.newsis.com/view/NISX20261224_0003922696",
+          "description": "상하이 외환시장에서 오전 9시44분(한국시간 10시44분) 시점에 위안화는 달러에 대해 1달러=6.69881~6.69898위안, 엔화에 대해선 100엔=4.13780~4.13790위안으로 거래됐다. 앞서 위안화 환율은 24일 새벽 달러에...",
+          "pubDate": "Thu, 24 Dec 2026 10:47:00 +0900"
         },
         {
-          "title": "한국은행, 금융시스템 안정 속 잠재 위험 경고…가계대출·부동산PF 주의",
-          "source": "news.bbsi.co.kr",
-          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126670",
-          "description": "대외부문에서는 경상수지 흑자 확대와 외환시장 수급 개선으로 원·달러 환율이 큰 폭으로 하락했고 외화조달 여건도 양호한 모습을 보였습니다. 외국인 국내 증권투자는 주식을 중심으로 큰 폭의 순유출을 기록했지만...",
-          "pubDate": "Wed, 23 Dec 2026 11:16:00 +0900"
+          "title": "[오늘의 환율] 12월 24일 원·달러 환율 1335.70원…주요국 통화 일제히...",
+          "source": "job-post.co.kr",
+          "url": "https://www.job-post.co.kr/news/articleView.html?idxno=247611",
+          "description": "서울 외환시장에서도 원·달러 환율이 하락세를 보이고 있다. 연말 수출업체의 달러 매도 물량과 위험자산 선호 심리 회복 등이 환율 하락 요인으로 작용하고 있다는 분석이 나온다. 일본 엔화·유로화 동반 하락...",
+          "pubDate": "Thu, 24 Dec 2026 10:42:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "12월 23일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. asiatoday.co.kr, businesspost.co.kr, womaneconomy.co.kr 등에서 보도되었으며, AI, 투자, 세계 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 24일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. bloter.net, dailian.co.kr, businessplus.kr 등에서 보도되었으며, 조원복, KCGI운용, 대표 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "세계 중앙은행, 2027년 5대 난제 직면…고물가·AI 투자 붕괴 위험·정치...",
-          "source": "asiatoday.co.kr",
-          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261223010009636",
-          "description": "◇ 워시 연준 의장, 수조달러 보유 채권 축소 추진·금리 예고 중단정치권의 압박과 별개로 연준 자체의 통화정책 운용 방식 개편도 각국 중앙은행의 변수가 됐다. 케빈 워시 연준 의장은 잇따른 위기 이후 연준이...",
-          "pubDate": "Wed, 23 Dec 2026 12:06:00 +0900"
+          "title": "조원복 KCGI운용 대표, '사람 살리는 금융' 릴레이 동참…다음 주자 신영...",
+          "source": "bloter.net",
+          "url": "https://www.bloter.net/news/articleView.html?idxno=682329",
+          "description": "유튜브 채널을 통해 금리와 채권, 연금 등을 다룬 금융교육 콘텐츠도 제공하고 있다. 한편 불법사금융 피해를 입었다면 금융감독원에 신고해 도움을 받을 수 있다. 과다채무 등으로 어려움을 겪고 있다면...",
+          "pubDate": "Thu, 24 Dec 2026 11:49:00 +0900"
         },
         {
-          "title": "[부광우의 정곡] 장부만 앞서간 KB증권의 선제적 반영",
-          "source": "businesspost.co.kr",
-          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=455144",
-          "description": "전신 가운데 하나인 옛 현대증권은 2012년 소액채권 금리 담합으로 검찰에 고발된 증권사에 들었고, 그때도 불복했다가 법원에서 내리 졌다. 그때 낸 과징금은 수업료가 되지 못한 꼴이다. 한 분기에 털어냈다고 3년 반의...",
-          "pubDate": "Wed, 23 Dec 2026 11:32:00 +0900"
+          "title": "\"사회적 책임 꾸준히 실천\"…조원복 KCGI운용 대표, '사람 살리는 금융'...",
+          "source": "dailian.co.kr",
+          "url": "https://www.dailian.co.kr/news/view/1731660/?sc=Naver",
+          "description": "KCGI자산운용은 2023년부터 어린이·청소년과 부모가 함께하는 경제캠프를 연 4회 개최하고 유튜브 채널에서는 금리와 채권, 연금 등을 다룬 금융교육 콘텐츠를 꾸준히 제공하고 있다. 한편 불법사금융 피해를 입은 경우...",
+          "pubDate": "Thu, 24 Dec 2026 11:27:00 +0900"
         },
         {
-          "title": "미래에셋자산운용, 최대 1500억 회사채 발행···8배 흥행 재현할까",
-          "source": "womaneconomy.co.kr",
-          "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262674",
-          "description": "☞개별 민평금리= 민간 채권평가사가 산정하는 개별 채권의 평가 ���리(수익률)를 말한다. *여성경제신문 기사는 기자 또는 외부 필자가 작성 후 AI를 이용해 교정·교열하고 문장을 다듬었음을 밝힙니다. 기사에...",
-          "pubDate": "Wed, 23 Dec 2026 11:26:00 +0900"
+          "title": "[금융권 이모저모]미래에셋자산운용, 글로벌AI사이버보안 ETF 순자산 200...",
+          "source": "businessplus.kr",
+          "url": "https://www.businessplus.kr/news/articleView.html?idxno=122036",
+          "description": "유튜브 채널을 통해 금리와 채권, 연금 등을 주제로 한 ��융교육 콘텐츠도 제공하고 있다. 그래픽=BNK부산은행 ◇BNK부산은행, BNK 썸 연말 홈경기서 팬 감사 행사·유소년 농구대회 마련 부산 BNK 썸 여자프로농구단은...",
+          "pubDate": "Thu, 24 Dec 2026 11:22:00 +0900"
         },
         {
-          "title": "금투협 “1월 채권시장 투자심리 개선될 것”",
-          "source": "biz.heraldcorp.com",
-          "url": "https://biz.heraldcorp.com/article/10978334?ref=naver",
-          "description": "100을 웃돌면 채권가격 상승(금리 하락)을 기대하는 심리가, 100을 밑돌면 채권가격 하락(금리 상승)을 예상하는 심리가 우세하다는 의미다. 금투협은 “향후 기준금리 경로 등 대내외 불확실성이 상존하나...",
-          "pubDate": "Wed, 23 Dec 2026 11:18:00 +0900"
+          "title": "“채권·기업어음 시장금리 산정에 참여”…iM증권, 금투협 보고회사 선...",
+          "source": "ddaily.co.kr",
+          "url": "https://www.ddaily.co.kr/page/view/2026122409413128018",
+          "description": "채권과 CP 시장에서 금리 수준을 판단하는 기준으로 활용된다. 금투협은 반기마다 금융회사의 거래실적과 가격 산정 능력 등을 평가해 보고회사를 선정한다. 채권은 3년 만기 국고채를 비롯한 16종류가 대상이다....",
+          "pubDate": "Thu, 24 Dec 2026 10:52:00 +0900"
         },
         {
-          "title": "'반도체·조선만 훨훨' 한계기업은 제자리⋯\"AI 투자 꺾이면 직격탄\" [금...",
-          "source": "etoday.co.kr",
-          "url": "https://www.etoday.co.kr/news/view/2664360",
-          "description": "올해 들어 은행권이 대기업 대출태도를 완화하고 우량기업이 채권 대신 금리 조건이 유리한 은행 대출로 이동하면서, 비우량기업의 자금조달 여건이 악화하고 비은행권 의존도가 높아질 가능성이 제기됐다. 한은은...",
-          "pubDate": "Wed, 23 Dec 2026 11:10:00 +0900"
+          "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI, 투자 해야 하는가\"",
+          "source": "hankyung.com",
+          "url": "https://www.hankyung.com/article/202612074842i",
+          "description": "AI 의 채권자금 수요가 금리에 미치는 영향은 어떨까요? 생산능력 확대 및 신제품 개발은 하이퍼스케일러와 프론티어 랩들에게 필수불가결한 과제이기 때문에—그리고 이들은 경쟁업체가 불쑥 성장하는 것을 원치 않기...",
+          "pubDate": "Thu, 24 Dec 2026 10:43:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "12월 23일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. thevaluenews.co.kr, sisajournal-e.com, ekn.kr 등에서 보도되었으며, 보험사, 기본자본, 확충 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 24일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. smarttoday.co.kr, thevaluenews.co.kr, sisajournal-e.com 등에서 보도되었으며, 보험사, 배당, 재개 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
+        {
+          "title": "보험사 배당 재개 기대감…하나증권 \"예상보다 빨라질 것\"",
+          "source": "smarttoday.co.kr",
+          "url": "https://www.smarttoday.co.kr/ko-kr/articles/114874",
+          "description": "금융당국의 해약환급금준비금 제도 완화 움직임에 현대해상과 한화손해보험, 한화생명의 배당 재개에 대한... 킥스비율 등 자본건전성도 고려해야 한다. 하나증권은 향후 신규 적립 부담이 완화된다는 점에 주목했다. 매년...",
+          "pubDate": "Thu, 24 Dec 2026 08:48:00 +0900"
+        },
         {
           "title": "[데이터 뉴스] 보험사 지급여력비율 분석 ③ : 경과조치 격차 축소…NH농...",
           "source": "thevaluenews.co.kr",
@@ -114,54 +121,47 @@
           "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226726",
           "description": "보험사는 기본자본으로 분류되는 신종자본증권을 만기 전 조기상환할 경우 상환 후 지급여력(K-ICS·킥스)... 이밖에 한화생명, ABL생명, 악사손해보험, 하나손보 등도 50%에 근접했다. 지난해 말 기준 해당 10개사 가운데...",
           "pubDate": "Tue, 22 Dec 2026 10:50:00 +0900"
-        },
-        {
-          "title": "[보험사 자본 전략①] 기본자본 킥스 하락…규제 앞두고 확충 난항",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450537",
-          "description": "ABL생명과 푸본현대생명은 기본자본 킥스 비율이 권고치를 밑돌았으나 자본감소분 경과조치(TAC)를 적용해 각각 59.8%, 128.2%의 기본자본 비율을 맞출 수 있었다. 대형 보험사 중에선 한화생명이 50.1%로 규제 수준을...",
-          "pubDate": "Mon, 21 Dec 2026 08:32:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "12월 23일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. junggi.co.kr, hellot.net, 4th.kr 등에서 보도되었으며, 반도체, 오전시황, 유니온머티리얼 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 24일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. datasom.co.kr, digitaltoday.co.kr, smedaily.co.kr 등에서 보도되었으며, 과기정통부, 국가과학기술자, 17명 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "[오전시황] 유니온머티리얼, 비트맥스 상한가, 외국인은 14거래일만에 순...",
-          "source": "junggi.co.kr",
-          "url": "https://www.junggi.co.kr/news/articleView.html?idxno=39028",
-          "description": "반도체와반도체장비 업종은 0.58% 올랐고 거래대금 3조3874억원이 몰렸다. 삼성전자는 1.06% 오른 18만800원에 거래됐다. 내린 업종은 32개였다. 건강관리기술 업종이 2.62% 내려 하락률이 가장 컸다. 전문소매...",
-          "pubDate": "Wed, 23 Dec 2026 12:08:00 +0900"
+          "title": "[분석] 기술 경쟁 넘어 생태계 전쟁 ··· AI 기업의 패권 전략",
+          "source": "datasom.co.kr",
+          "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211445",
+          "description": "엔비디아가 반도체의 활용 영역을 넓혀 수요를 확보하는 방식이라면 빅테크는 이미 보유한 서비스 수요를 기반으로 반도체까지 내재화하는 방식이다. 삼성전자는 제조, 네이버·LG는 서비스와 산업 삼성전자의...",
+          "pubDate": "Thu, 24 Dec 2026 12:00:00 +0900"
         },
         {
-          "title": "美 의회, 對中 반도체 수출 규제 강화법 통과…글로벌 반도체주 급락",
-          "source": "hellot.net",
-          "url": "https://www.hellot.net/news/article.html?no=117359",
-          "description": "유럽에서는 ASML과 ASM인터내셔널, BE세미컨덕터인더스트리스가 하락세를 보였으며 아시아 증시에서도 삼성전자와 SK하이닉스, 한미반도체 등 주요 반도체 기업의 주가가 약세를 나타냈다. 유럽 정치권은 미국의...",
-          "pubDate": "Wed, 23 Dec 2026 12:04:00 +0900"
+          "title": "과기정통부, '국가과학기술자' 17명 첫 선정…최대 5년간 연 1억원 지원",
+          "source": "digitaltoday.co.kr",
+          "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725197",
+          "description": "◆67개 기관 158명 지원…산업계 선정자 3명 모두 삼성 계열사 과기정통부는 지난 9월 사업 공고를 시작으로... ◆60년 수학 난제 해결부터 초미세 반도체 회로 개발까지 기초과학 분야에서는 60년간 풀리지 않았던...",
+          "pubDate": "Thu, 24 Dec 2026 12:00:00 +0900"
         },
         {
-          "title": "AI 추론이 바꾼 반도체 투자지도..운용사들, 메모리 ETF 경쟁",
-          "source": "4th.kr",
-          "url": "http://www.4th.kr/news/articleView.html?idxno=2124756",
-          "description": "신한자산운용(대표 이석원)이 10월 7일 상장한 'SOL 글로벌DRAM반도체플러스'는 마이크론 27.28%, 삼성전자 25.36%, SK하이닉스 24.76% 등 3사의 합산 비중이 77.4%다. 나머지는 어플라이드머티어리얼즈와 램리서치, 샌디스크...",
-          "pubDate": "Wed, 23 Dec 2026 12:04:00 +0900"
+          "title": "과기정통부 첫 국가과학기술자 17명 선정",
+          "source": "smedaily.co.kr",
+          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368017",
+          "description": "산업계 선정자 3명은 모두 삼성 소속이다. 이종호 삼성전기 마스터는 인공지능(AI) 서버와 스���트폰에... 학계에서는 반도체와 배터리 등 산업 기술 연구자들이 이름을 올렸다. 신현석 성균관대 교수는 유전율을 기존...",
+          "pubDate": "Thu, 24 Dec 2026 12:00:00 +0900"
         },
         {
-          "title": "“대출 막히고 생활비 부족”...카드론·현금서비스 다시 불어났다",
-          "source": "ekn.kr",
-          "url": "https://www.ekn.kr/web/view.php?key=20261223022137002",
-          "description": "기업별로 보면 신한카드가 8조518억원으로 가장 많고, 삼성카드(6조8395억원)·KB국민카드(6조5290억원)... 업계 관계자는 “반도체 호황이 내수 반등으로 이어지지 않으면서 외형성장과 내실간 간극이 넓어지고 있다\"며...",
-          "pubDate": "Wed, 23 Dec 2026 12:02:00 +0900"
+          "title": "서울대도, 반도체 계약학과 신설…2028학년도 첫 모집목표",
+          "source": "seouleconews.com",
+          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95876",
+          "description": "24일 대학가에 따르면 서울대 공과대학은 이달 16일 전체교수회의를 열고 입학정원 40명 규모의 반도체 계약학과 신설안을 마련해 대학본부에 제출했다. 삼성전자와 SK하이닉스 등이 학과 운영을 지원하고, 입학생들이...",
+          "pubDate": "Thu, 24 Dec 2026 11:58:00 +0900"
         },
         {
-          "title": "내년 서울 집값 0.5% 오를 때, 전셋값은 3.7% 뛴다…‘2028년이 문제’ ...",
-          "source": "biz.heraldcorp.com",
-          "url": "https://biz.heraldcorp.com/article/10978444?ref=naver",
-          "description": "서종대 주택산업연구원장은 이날 간담회에서 “삼성전자·SK하이닉스 등 반도체 호황에 따른 유동성 확대가 내년까지는 지속될 것”이라며 “2027년에는 집값이 하향 안정될 것으로 전망했지만, 2028년에는 빠르게...",
-          "pubDate": "Wed, 23 Dec 2026 12:01:00 +0900"
+          "title": "스페이스X, 엔비디아 칩 구매 전망… 연말 글로벌 금융시장 호재 잇따라",
+          "source": "munhwa.com",
+          "url": "https://www.munhwa.com/article/11641118?ref=naver",
+          "description": "반도체 투톱 주가도 오름세다. 오전 10시 30분 현재 삼성전자는 전 거래일 대비 1.05% 상승한 18만2700원, SK하이닉스는 0.25% 오른 118만 원에 거래됐다. 이날 국내 증시 상승은 간밤 뉴욕증시에서 인공지능(AI) 관련...",
+          "pubDate": "Thu, 24 Dec 2026 11:57:00 +0900"
         }
       ]
     }

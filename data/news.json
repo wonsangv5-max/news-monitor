@@ -1,92 +1,99 @@
 {
-  "updatedAt": "2026-12-27T02:19:18.247Z",
+  "updatedAt": "2026-12-28T02:42:22.137Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "12월 27일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. coinreaders.com, newsclaim.co.kr, jasm.co.kr 등에서 보도되었으며, 달러, 2027, 5246 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 28일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. kidd.co.kr, news.einfomax.co.kr, kbmaeil.com 등에서 보도되었으며, 엔화, 환율, 외환 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "[서학개미 레이더] 큐니티 3,800만 달러 투입…대만 캠퍼스 인수",
-          "source": "coinreaders.com",
-          "url": "http://coinreaders.com/281413",
-          "description": "원화 환산에는 24일 서울 외환시장 오후 3시 30분 기준 원·달러 환율 1,335.40원을 적용했다.인수 대상은 회사가 앞서 발표한 첨단 혁신·제조 센터(AIMC)와 별도의 시설이다. 회사는 고객사와 가까운 곳에서 반도체...",
-          "pubDate": "Sun, 27 Dec 2026 09:28:00 +0900"
+          "title": "원-엔화 환율, 3원 이상 하락하면서 824원 초반대로 내려서…달러-엔화...",
+          "source": "kidd.co.kr",
+          "url": "https://kidd.co.kr/news/248621",
+          "description": "도쿄 외환시장에서 달러-엔화 환율은 1달러 당 161.92엔을 기록했는데, 이는 직전 장마감 시점보다 0.17엔 내린 금액이다. 미국이 금리 인상에 나설 것이라는 시장 전망이 이어진 것이 영향을 미쳤다.",
+          "pubDate": "Mon, 28 Dec 2026 11:30:00 +0900"
         },
         {
-          "title": "[증시 전망]코스피 5246 마감 연말 마지막 3거래일…29일 배당락·31일 F...",
-          "source": "newsclaim.co.kr",
-          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088582",
-          "description": "원/달러 환율은 서울 외환시장에서 3.5원 내린 1335.4원으로 거래를 마쳤다. 미국 증시는 24일(현지시간) 조기 폐장했다. S&P500은 0.71% 오른 7430.93, 나스닥은 0.63% 오른 25187.15, 다우지수는 0.86% 오른 50539.15였다....",
-          "pubDate": "Sun, 27 Dec 2026 07:48:00 +0900"
+          "title": "[외환] 1,330원대 중후반 등락…박싱데이 '얇은 장'",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451473",
+          "description": "28일 서울 외환시장에서 달러-원 환율은 오전 9시 17분 현재 전 거래일 서울장 종가(1,334.10원) 대비 2.00원 상승한 1,336.10원에 거래됐다. 지난 26일 뉴욕장 종가(1,339.40원) 대비로는 3.30원 내린 수준이다. 달러-원은 1,337....",
+          "pubDate": "Mon, 28 Dec 2026 11:30:00 +0900"
         },
         {
-          "title": "[중앙신문 12월 27일 아침뉴스] 민주당 내 김민석 리더십 비판, 중·고교...",
-          "source": "jasm.co.kr",
-          "url": "https://www.jasm.co.kr/news/view/329218/?sc=Naver",
-          "description": "금리가 추가로 오르고 미 연준이 두 차례 인상해 연말 4.50∼4.75% 수준에 이를 수 있다고 내다봤다. 달러 강세·외국인 수급 변수 속에서 환율은 1300���대 초반 흐름이 거론되며 기업 자금조달과 외환시장 변동성이 주목된다.",
-          "pubDate": "Sun, 27 Dec 2026 06:56:00 +0900"
+          "title": "연말 환율 출렁…포항 제조업 득실 계산 분주",
+          "source": "kbmaeil.com",
+          "url": "https://www.kbmaeil.com/article/20261228500088",
+          "description": "28일 서울 외환시장에서 원·달러 환율은 오전 8시 20분 기준 1339.40원에 거래됐다. 엔·달러 환율도 162엔에 근접하는 등 엔화 약세 흐름이 이어지고 있다. 환율 ��동을 바라보는 포항지역 제조업계의 셈법은 복잡하다....",
+          "pubDate": "Mon, 28 Dec 2026 11:26:00 +0900"
         },
         {
-          "title": "원·달러, 내년 상반기 1200원대 가능성…하반기엔 반등할 듯",
+          "title": "[외환] 9시 이전 마(MAR) '파' 거래…픽싱 스퀘어",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451463",
+          "description": "서울외환시장에서 오전 9시 이전 마(MAR, 시장평균환율) 호가는 '파(0)' 수준을 나타냈다. 28일 복수의 중개사에 따르면 서울외환시장의 달러-원 스팟 마 가격은 '파'에 거래됐다. 차액결제선물환(NDF) 픽싱 포지션은...",
+          "pubDate": "Mon, 28 Dec 2026 11:06:00 +0900"
+        },
+        {
+          "title": "[올댓차이나] 위안화 기준치 1달러=6.7017위안…0.019% 절하",
           "source": "newsis.com",
-          "url": "https://www.newsis.com/view/NISX20261224_0003923688",
-          "description": "27일 서울 외환시장에 따르면 지난 24일 원·달러 환율은 주간 거래에서 3.5원 내린 1335.4원으로 거래를 마무리했다. 지난주 첫 거래일인 21일에는 5.7원 내린 1332.4원으로 마감했고, 다음날인 22일에는 6.9원 오른 1339.3원으로...",
-          "pubDate": "Sun, 27 Dec 2026 06:00:00 +0900"
-        },
-        {
-          "title": "[2027 경제전망] ④ \"한미 금리 더 오른다…환율은 1,300원대 초반\"",
-          "source": "yna.co.kr",
-          "url": "https://www.yna.co.kr/view/AKR20261226045500002?input=1195m",
-          "description": "외환시장의 수급 구조가 변화한 것에 주로 기인한다\"며 \"해외 투자가 상시적 외환 수요 요인으로 자리 잡으면서 과거보다 원화 약세 압력이 커진 것은 사실\"이라고 설명했다. 다만 고환율이 구조적으로 고착화할...",
-          "pubDate": "Sun, 27 Dec 2026 05:47:00 +0900"
+          "url": "https://www.newsis.com/view/NISX20261228_0003925593",
+          "description": "상하이 외환시장에서 오전 9시46분(한국시간 10시46분) 시점에 위안화는 달러에 대해 1달러=6.68262~6.68268위안, 엔화에 대해선 100엔=4.11930~4.11935위안으로 거래됐다. 앞서 위안화 환율은 26일 새벽 달러에...",
+          "pubDate": "Mon, 28 Dec 2026 10:49:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "12월 27일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. news1.kr, namdonews.com, sentv.co.kr 등에서 보도되었으며, 증시, 2026, 1억 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 28일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. e2news.com, newspim.com, fetv.co.kr 등에서 보도되었으며, 한수원, 독자신용등급, 상향 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "1억 굴려 2억 되지만 7억 되기도…홍춘욱 전문가 목돈 투자법 '깜짝'",
-          "source": "news1.kr",
-          "url": "https://www.news1.kr/society/general-society/6399315",
-          "description": "다만 과거 투자 성과가 미래 수익률을 보장하는 것은 아니다. 자산 배분 전략 역시 원금 손실 가능성이 있으며 CD 금리형 ETF와 단기채권 ETF도 은행 예금과 달리 예금자보호 대상이 아니다.",
-          "pubDate": "Sun, 27 Dec 2026 11:04:00 +0900"
+          "title": "'원전 VC' 관철 한수원 S&P 독자신용등급 8년 만에 상향",
+          "source": "e2news.com",
+          "url": "http://www.e2news.com/news/articleView.html?idxno=337547",
+          "description": "이번 등급 상향으로 해외채권 발행 시 조달금리 인하와 투자자 저변 확대 등 금융 여건이 개선될 것으로 기대하고 있다. 향후 대규모 해외 프로젝트를 추진하는 과정에서도 발주처와 글로벌 금융기관의 신뢰를 높이는...",
+          "pubDate": "Mon, 28 Dec 2026 11:40:00 +0900"
         },
         {
-          "title": "[주간증시전망]올해 마지막 거래 주간…코스피 상승세 이어갈까",
-          "source": "namdonews.com",
-          "url": "https://www.namdonews.com/news/articleView.html?idxno=933210",
-          "description": "서상영 미래에셋증권 상무는 지난주 미국 20년물 국채 입찰에서 양호한 수요가 나타난 데다 최근 금리 상승으로 채권의 가격 매력이 높아졌고 연말 포트폴리오 조정에 따른 매수 수요도 기대된다는 점에서 국채금리의...",
-          "pubDate": "Sun, 27 Dec 2026 10:42:00 +0900"
+          "title": "한수원, S&P 독자신용등급 8년만에 상향...ʻBBBʼ 획득",
+          "source": "newspim.com",
+          "url": "https://www.newspim.com/news/view/20261228000512",
+          "description": "한수원은 이번 등급 상향으로 해외채권 발행 시 조달금리 인하와 투자자 저변 확대 등 금융 여건이 개선될 것으로 기대하고 있다. 또한 향후 대규모 해외 프로젝트를 추진하는 과정에서도 발주처와 글로벌...",
+          "pubDate": "Mon, 28 Dec 2026 11:37:00 +0900"
         },
         {
-          "title": "농협금융, 은행은 안정·보험은 쇄신…수익구조 재정비",
-          "source": "sentv.co.kr",
-          "url": "https://www.sentv.co.kr/article/view/sentv202612240186",
-          "description": "신계약 확대 등에 힘입어 보험손익은 개선됐지만, 금리 상승에 따른 채권 평가손익 감소 등으로 투자손익이 줄었다. 농협생명 대표 후보인 백 실장은 농업·공공금융 분야에서 전문성을 쌓아왔으며, 농협손해보험 대표...",
-          "pubDate": "Sun, 27 Dec 2026 09:18:00 +0900"
+          "title": "KB운용, 국고채 30년 ETF 3개월 수익률 17.76% 기록",
+          "source": "fetv.co.kr",
+          "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316027",
+          "description": "채권은 금리가 하락하면 가격이 상승하는 특성이 있다. 특히 만기가 긴 채권은 금리 변화에 따른 가격 변동폭이 상대적으로 크다. 해당 ETF는 보유 국고채를 담보로 자금을 조달해 채권을 추가 매수하는...",
+          "pubDate": "Mon, 28 Dec 2026 11:36:00 +0900"
         },
         {
-          "title": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(...",
-          "source": "yna.co.kr",
-          "url": "https://www.yna.co.kr/view/AKR20261225024700008?input=1195m",
-          "description": "채권 금리는 가격과 반대로 움직이기 때문에, 금리가 뛰면 채권값은 떨어지고 반대로 금리가 내리면 값이 오른다. 긴축 사이클이 지속되는 가운데 AI 투자 우려 속 경기 둔화 전망은 장단기 금리차 역전으로...",
-          "pubDate": "Sun, 27 Dec 2026 07:02:00 +0900"
+          "title": "AI 투자·국방비가 키운 자금조달 … 올해 세계 주식·채권 발행 15조달...",
+          "source": "newdaily.co.kr",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850147.html",
+          "description": "글로벌 금리와 채권 수급의 변화는 국내 금융시장에도 변수다. 미국을 비롯한 주요국의 국채 발행 확대와 AI 기업의 대규모 차입이 시장금리를 끌어올릴 경우 국내 기업의 회사채 발행 여건과 투자자금 조달 비용에도...",
+          "pubDate": "Mon, 28 Dec 2026 11:22:00 +0900"
         },
         {
-          "title": "9000피 땐 더 오른다고, 5000피 땐 싸다고…'매수' 권한 증권가",
-          "source": "news.tf.co.kr",
-          "url": "https://news.tf.co.kr/read/economy/2405547.htm",
-          "description": "대신증권은 8월 3일 채권금리 상승과 추가 기준금리 인상 가능성을 반영해 올해 코스피 목표치를 1만1500에서 9300으로 하향 조정했다. 다만 코스피 12개월 선행 PER이 4.74배로 2000년 이후 최저 수준까지 떨어졌다며...",
-          "pubDate": "Sun, 27 Dec 2026 00:01:00 +0900"
+          "title": "내년 개인용 국채 판매대행 기관 선정…설욕 벼르는 금융기관들",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451470",
+          "description": "최근 채권 금리가 상대적으로 높은 수준을 유지하면서 개인용 국채의 투자 매력도 커졌다는 평가다. 인공지능(AI) 투자 관련 우려 등으로 주식시장의 변동성이 커지는 상황에서 개인용 국채는 대안 투자처로 부각될 수...",
+          "pubDate": "Mon, 28 Dec 2026 11:22:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "12월 27일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. smarttoday.co.kr, thevaluenews.co.kr, sisajournal-e.com 등에서 보도되었으며, 보험사, 배당, 재개 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 28일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. news.einfomax.co.kr, smarttoday.co.kr, thevaluenews.co.kr 등에서 보도되었으며, 뉴스, 보험사, 배당 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
+        {
+          "title": "[2026 보험·여신 10대 뉴스①] 5세대 실손·1,200%룰 도입…M&A 지각변동",
+          "source": "news.einfomax.co.kr",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451400",
+          "description": "2026년 국내 보험업권은 5세대 실손의료보험 출시와 판매수수료 개편, 기본자본 지급여력비율(K-ICS·킥스)... 반면 미래에셋생명과 한화생명 등 보험사에서도 해킹에 따른 개인정보 유출 사고가 잇따라 발생하면서...",
+          "pubDate": "Mon, 28 Dec 2026 08:32:00 +0900"
+        },
         {
           "title": "보험사 배당 재개 기대감…하나증권 \"예상보다 빨라질 것\"",
           "source": "smarttoday.co.kr",
@@ -114,54 +121,47 @@
           "url": "https://www.ekn.kr/web/view.php?key=20261222025416391",
           "description": "그러나 이미 보험업계에는 신지급여력제도(K-ICS·킥스)가 적용되고 있다. 9월말 기준 한화생명은 171.0%, 현대해상은 210.3%, 한화손보는 231.1%로 집계됐다. '둠스데이'급 충격이 와도 보험금과 해약환급금을 지급하는데...",
           "pubDate": "Tue, 22 Dec 2026 11:40:00 +0900"
-        },
-        {
-          "title": "기본자본 확충 특례, 취약 보험사엔 '그림의 떡'",
-          "source": "kbanker.co.kr",
-          "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226726",
-          "description": "보험사는 기본자본으로 분류되는 신종자본증권을 만기 전 조기상환할 경우 상환 후 지급여력(K-ICS·킥스)... 이밖에 한화생명, ABL생명, 악사손해보험, 하나손보 등도 50%에 근접했다. 지난해 말 기준 해당 10개사 가운데...",
-          "pubDate": "Tue, 22 Dec 2026 10:50:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "12월 27일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. socialvalue.kr, smedaily.co.kr, biz.newdaily.co.kr 등에서 보도되었으며, SK하이닉스, 60, 엔비디아 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "12월 28일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. biz.sbs.co.kr, news.tf.co.kr, newstnt.com 등에서 보도되었으며, 양산, 하이닉스, HBM4E 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "엔비디아 의존도 낮아지는 HBM 시장…삼성전자, SK하이닉스 턱밑 추격",
-          "source": "socialvalue.kr",
-          "url": "https://www.socialvalue.kr/news/view/1065579394516532",
-          "description": "▲ 삼성전자·SK하이닉스./사진=연합뉴스 제공 엔비디아에 집중됐던 HBM 수요가 AMD와 주문형 반도체(ASIC) 시장 등으로 분산되면서 삼성전자의 입지도 한층 넓어질 것으로 기대된다. 삼성전자는 그간 브로드컴, AMD...",
-          "pubDate": "Sun, 27 Dec 2026 11:18:00 +0900"
+          "title": "하이닉스, HBM4E 8단 첫 양산…삼전과 주도권 경쟁",
+          "source": "biz.sbs.co.kr",
+          "url": "https://biz.sbs.co.kr/article_hub/20000355283?division=NAVER",
+          "description": "내년 상반기 양산에 돌입할 예정인 가운데 삼성전자의 HBM 출하량 점유율이 올해 31%에서 내년 40%로 올라 37%로 예상되는 SK하이닉스를 앞설 것이란 전망도 나왔습니다. 구글 등 빅테크들이  자체 AI 반도체 도입을...",
+          "pubDate": "Mon, 28 Dec 2026 11:41:00 +0900"
         },
         {
-          "title": "이재용, 새해 벽두 삼성 사장단 소집",
-          "source": "smedaily.co.kr",
-          "url": "http://www.smedaily.co.kr/news/articleView.html?idxno=368077",
-          "description": "사진/연합뉴스 이재용 삼성전자 회장이 내년 1월 2일 삼성그룹 전 계열사 사장단을 소집한다. 반도체 업황 호조에 힘입어 사상 최대 실적을 거두고 있는 삼성이 인공지능(AI)과 휴머노이드 로봇, 데이터센터 냉난방공조...",
-          "pubDate": "Sun, 27 Dec 2026 11:18:00 +0900"
+          "title": "민형배 시장 \"통합 성과, 시민 삶 속에서 구체적으로 실현하겠다\"",
+          "source": "news.tf.co.kr",
+          "url": "https://news.tf.co.kr/read/national/2405983.htm",
+          "description": "그는 특히 \"삼성전자와 SK하이닉스의 800조 원 규모 투자계획은 전남광주의 미래뿐 아니라 대한민국 산업의 판도를 바꿀 역사적인 프로젝트\"라며 \"반도체 국가산단 조성과 핵심 기반시설 구축에 속도를 내겠다\"고 밝혔다....",
+          "pubDate": "Mon, 28 Dec 2026 11:40:00 +0900"
         },
         {
-          "title": "[인사] 우리금융그룹",
-          "source": "biz.newdaily.co.kr",
-          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750049.html",
-          "description": "김미선 ▲ 삼성반도체 임상제 ▲ 성남공단 정흥석 ▲ 수원 최양범 ▲ 안산 성미경 ▲ 일산중앙 차��호 ▲ 판교역프리미엄 성기호 ▲ 평촌 권동순 ▲ 평택 최윤복 ▲ 하안동 강기석 ▲ 화정역 손민우 ▲ 엑스포 성문희...",
-          "pubDate": "Sun, 27 Dec 2026 11:14:00 +0900"
+          "title": "[특징주] 외국인 'KBI동양철관·나노엔텍', 기관 'LS에코에너지·쓰리빌...",
+          "source": "newstnt.com",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=735963",
+          "description": "이날 증시는 미국의 대중국 반도체 수출 규제 부담으로 삼성전자와 SK하이��스 등 반도체 대형주가 약세를 보이는 가운데 코스피와 코스닥은 엇갈린 흐름을 나타내고 있다. ◆ 외국인, 한온시스템·KBI동양철관...",
+          "pubDate": "Mon, 28 Dec 2026 11:40:00 +0900"
         },
         {
-          "title": "SK하이닉스, HBM4E 조기 양산⋯삼성전자와 7세대 경쟁 본격화",
-          "source": "inews24.com",
-          "url": "http://www.inews24.com/view/9992239",
-          "description": "삼성전자는 지난 5월 세계 최초로 HBM4E 12단 제품의 샘플을 글로벌 고객사에 출하했다. HBM4E에 10나노급 6세대 D램과 4나노 로직 다이를 적용하는 등 반도체 설계·생산 역량을 결집해 시장 공략에 속도를 내고 있다....",
-          "pubDate": "Sun, 27 Dec 2026 11:14:00 +0900"
+          "title": "코스피 5190선 약세·코스닥 강세…증권가 \"내년 주도주, 반도체에서 AI...",
+          "source": "pointe.co.kr",
+          "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89823",
+          "description": "반도체·자동차 약세 vs 바이오·희토류 급등…코스닥은 반등 시가총액 상위 종목에서는 반도체와 자동차주의 부진이 두드러졌다. 삼성전자는 1.91% 내린 18만200원, SK하이닉스는 3.06% 하락한 114만2000원에 거래...",
+          "pubDate": "Mon, 28 Dec 2026 11:40:00 +0900"
         },
         {
-          "title": "'의대 쏠림' 여전…연·고대 반도체 수시 합격자 60% 등록 포기",
-          "source": "daejonilbo.com",
-          "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323197",
-          "description": "삼성전자와 연계된 연세대 시스템반도체공학과 역시 최초 합격자 75명 중 41명(54.7%)이 빠져나갔다. 이 같은 이탈 흐름은 미래차 분야 계약학과에서도 확인됐다. 현대자동차 채용 연계형인 고려대...",
-          "pubDate": "Sun, 27 Dec 2026 11:11:00 +0900"
+          "title": "SK하이닉스, 7세대 HBM 첫 양산…선두 굳히기 총력",
+          "source": "news.tf.co.kr",
+          "url": "https://news.tf.co.kr/read/economy/2405990.htm",
+          "description": "28일 반도체 업계에 따르면 SK하이닉스가 HBM4E 양산에 성공하면서 차세대 인공지능(AI) 메모리 시장을 둘러싼 경쟁이 본격화하고 있다. 삼성전자 역시 HBM4E 12단 제품의 고객사 품질 검증을 마치고 내년 상반기...",
+          "pubDate": "Mon, 28 Dec 2026 11:40:00 +0900"
         }
       ]
     }

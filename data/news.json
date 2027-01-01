@@ -1,97 +1,111 @@
 {
-  "updatedAt": "2026-12-31T03:28:39.978Z",
+  "updatedAt": "2027-01-01T03:34:41.798Z",
   "results": [
     {
       "keyword": "외환시장 환율",
-      "summary": "12월 31일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. news.einfomax.co.kr, nocutnews.co.kr, biz.heraldcorp.com 등에서 보도되었으며, 달러, 환율, 51 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "1월 1일 기준 \"외환시장 환율\" 관련 뉴스 5건이 수집되었습니다. kihoilbo.co.kr, megaeconomy.co.kr, hansbiz.co.kr 등에서 보도되었으며, 2026년, 11년, 만에 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "[외환] '아듀 2026' 막바지 네고에 하락 전환",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452092",
-          "description": "31일 서울 외환시장에서 달러-원 환율은 오전 9시 18분 현재 전일 서울장 종가(1,333.00원) 대비 0.80원 하락한 1,332.20원에 거래됐다. 이날 뉴욕장 종가(1,336.30원) 대비로는 4.10원 내린 수준이다. 달러-원은 글로벌 달러...",
-          "pubDate": "Thu, 31 Dec 2026 11:24:00 +0900"
+          "title": "[2026년 금융시장 결산] 코스피 1년간 22.87% 올랐는데…고점 투자자는 ...",
+          "source": "kihoilbo.co.kr",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045793",
+          "description": "AI 생성 이미지 외환시장에서도 상반기와 하반기의 흐름이 달랐다. 원·달러 환율은 6월 말 1,549.40원에서 연말 1,325.90원으로 내려왔다. 하반기에만 달러당 223.50원 하락하며 원화 가치가 상승했다. 국내...",
+          "pubDate": "Fri, 01 Jan 2027 12:16:00 +0900"
         },
         {
-          "title": "올해 마지막 외환시장 거래…원·달러 환율 1330원대",
-          "source": "nocutnews.co.kr",
-          "url": "https://www.nocutnews.co.kr/news/6629564?utm_source=naver&utm_medium=article&utm_campaign=20261231112139",
-          "description": "서울 외환시장에 따르면 이날 오전 10시 9분 원·달러 환율은 1333.0원이다. 미국 연방준비제도(Fed·연준)의 12월 연방공개시장위원회(FOMC) 회의록이 공개되며 추가 금리 인상 가능성이 커진 만큼 달러가 강세를 보일...",
-          "pubDate": "Thu, 31 Dec 2026 11:22:00 +0900"
+          "title": "뉴욕증시, 2026년 마지막 거래일 나흘째 하락…이란 공습 검토·구리 관...",
+          "source": "megaeconomy.co.kr",
+          "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065581766246550",
+          "description": "앞서 2026년 폐장일인 12월 30일 코스피는 전 거래일보다 60.64포인트(1.16%) 내린 5177.80(연간 +22.9%), 코스닥은 17.31포인트(2.27%) 오른 779.11(연간 -15.8%)로 거래를 마쳤으며, 서울 외환시장에서 원·달러 환율은 1333....",
+          "pubDate": "Fri, 01 Jan 2027 12:00:00 +0900"
         },
         {
-          "title": "1555원→1330원 ‘역 V자’ 원/달러 환율…내년 1200원대 전망도 [혼돈의...",
-          "source": "biz.heraldcorp.com",
-          "url": "https://biz.heraldcorp.com/article/10985184?ref=naver",
-          "description": "이 돈이 외환시장에 풀리면 환율은 더 떨어질 수 있다. 시장에서는 1200원대 전망까지 나온다. 영국계 투자은행 바클레이즈는 내년 3분기 말과 4분기 말 환율을 1230원으로 제시했다. iM증권은 내년 평균을...",
-          "pubDate": "Thu, 31 Dec 2026 11:22:00 +0900"
+          "title": "11년 만에 가장 센 달러…반도체 호황에 원화 8.5% '껑충'",
+          "source": "hansbiz.co.kr",
+          "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900480",
+          "description": "일본 외환당국의 시장 개입에도 엔·달러 환율은 연말 달러당 162.92엔까지 ���라 연간 약 4% 상승했다. 영국 파운드화와 호주달러도 각각 달러 대비 6%, 3% 하락했다. ▲수출이 지탱한 원화…환율 1년 새 113원 하락 주요국...",
+          "pubDate": "Fri, 01 Jan 2027 11:02:00 +0900"
         },
         {
-          "title": "‘韓은 100억달러 송금…日은 美 투자할 돈 美은행서 빌렸다",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02551846645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "description": "달러화로 자금을 빌려 현지 사업에서 벌어들인 달러로 상환하면 환율 변동에 따른 위험도 낮출 수 있다.... 대미투자 약속을 지키면서도 국내 외환시장에 미치는 충격을 최소화하는 금융 전략이 필요한 시점이다....",
-          "pubDate": "Thu, 31 Dec 2026 11:14:00 +0900"
+          "title": "2026년 달러가치 11년 만에 최고 수준…원화는 이례적 강세",
+          "source": "news2day.co.kr",
+          "url": "https://www.news2day.co.kr/article/20270101500022",
+          "description": "서울외환시장에 따르면 지난해 12월31일 원·달러 환율은 1325.9원으로 마감해 전년 말(1439원) 대비 113.1원 내리면서 원화가치는 8.5% 올라갔다. 시장 전문가들은 반도체 수출 호조에 따라 국내 달러 유입이 늘었고...",
+          "pubDate": "Fri, 01 Jan 2027 10:50:00 +0900"
         },
         {
-          "title": "11월까지 국세 100.3조 더 걷혔다…법인세만 51.8조 급증",
-          "source": "newspim.com",
-          "url": "https://www.newspim.com/news/view/20261231000288",
-          "description": "서울 외환시장에서 달러/원 환율은 15:30분 기준으로 전 거래일 종가보다 환율 환율 2.7원 오른 1333.0원에 마감했다. 이날 오후 서울 중구 하나은행 딜링룸에서 딜러들이 업무를 보�� 있다. 2026.12.30 kunjoo...",
-          "pubDate": "Thu, 31 Dec 2026 11:00:00 +0900"
+          "title": "달러 11년만에 최대 강세…유로·엔 약세 속 원화는 반등",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20270101000051",
+          "description": "미국과 일본의 금리 차이로 엔화 매도 압력이 이어졌고, 일본 당국의 외환시장 개입에도 달러당 160엔을... 원/달러 환율은 31일 1325.9원으로 마감하며 작년 말 보다 113.1원 하락했다. 원화 가치가 8.5% 상승한 셈이다....",
+          "pubDate": "Fri, 01 Jan 2027 10:17:00 +0900"
         }
       ]
     },
     {
       "keyword": "채권 금리",
-      "summary": "12월 31일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. tokenpost.kr, theguru.co.kr, news.einfomax.co.kr 등에서 보도되었으며, 25, 77, AI 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "1월 1일 기준 \"채권 금리\" 관련 뉴스 5건이 수집되었습니다. ekn.kr, etnews.com, moneystorm.kr 등에서 보도되었으며, 증시, 하락, 막판에 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "AI 투자 거품 붕괴 우려에 비트코인 취약성 부각…기술주 하락일 77% 동...",
-          "source": "tokenpost.kr",
-          "url": "https://www.tokenpost.kr/news/cryptocurrency/462783",
-          "description": "DC는 지난 11월 말 투기등급 채권의 가산금리가 크게 벌어졌으며, 한 집계에서는 한 주 동안 약 0.5%포인트 상승했다고 말했다. 위험도가 높은 기업에 돈을 빌려줄 때 투자자가 요구하는 추가 수익률이 높아진 것으로...",
-          "pubDate": "Thu, 31 Dec 2026 11:18:00 +0900"
+          "title": "“막판에 트럼프가 망쳤네”…美 증시, 85년 만에 이런 일이 [머니+]",
+          "source": "ekn.kr",
+          "url": "https://www.ekn.kr/web/view.php?key=20270101023070418",
+          "description": "인플레이션 재가속 우려에 글로벌 채권금리의 벤치마크인 미 10년물 국채금리는 5.21%까지 치솟았다. 연말 종가 기준으로 1999년 이후 27년 만에 최고치다. 블룸버그통신에 따르면 인터랙티브 브로커스의 스티브...",
+          "pubDate": "Fri, 01 Jan 2027 12:12:00 +0900"
         },
         {
-          "title": "금리에 발목 잡힌 금값...\"2030년까지 내리막\" 전망도",
-          "source": "theguru.co.kr",
-          "url": "https://www.theguru.co.kr/news/article.html?no=111758",
-          "description": "금리가 오르면 채권 등 이자 수익을 얻을 수 있는 자산의 투자 매력이 높아지는 반면 이자를 지급하지 않는 금의 투자 매력은 떨어진다. 달러 강세 역시 다른 통화를 사용하는 투자자들의 금 매입 비용을 높여...",
-          "pubDate": "Thu, 31 Dec 2026 10:28:00 +0900"
+          "title": "주식 포기하고 베팅한 안전자산의 배신…'6년째 하락' 국채, 속타는 서...",
+          "source": "etnews.com",
+          "url": "https://www.etnews.com/20270101000061",
+          "description": "만기가 긴 채권일수록 금리 상승에 따른 가격 하락폭도 크다. 낮은 이자율이 적용되는 기간이 ���어 금리 변화에 더 민감하기 때문이다. 연 3%의 이자를 지급하는 액면가 100만원짜리 채권의 시장금리가 5%로 상승한다고...",
+          "pubDate": "Fri, 01 Jan 2027 11:11:00 +0900"
         },
         {
-          "title": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해",
-          "source": "news.einfomax.co.kr",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452068",
-          "description": "연초효과로 크게 수익을 낼 수 있는 상황은 아니라고 보고, 기대감을 낮추려고 하고 있다\"고 언급했���. 연중 금리 고점을 가늠하기 분주했던 서울채권시장은 이제 금리 하단을 두고 고민하며 새해를 준비하고 있다.",
-          "pubDate": "Thu, 31 Dec 2026 10:16:00 +0900"
+          "title": "[마켓 뷰] 외국인 돌아와야 코스피 다시 뛴다…2027년 증시, AI 수익화·...",
+          "source": "moneystorm.kr",
+          "url": "https://www.moneystorm.kr/news/articleView.html?idxno=10286",
+          "description": "시장금리 상승으로 이자수익이 높아진 데다 경기 둔화로 금리가 하락하면 채권 가격 상승에 따른 자본차익도 기대할 수 있기 때문이다. JP모간은 채권이 위험자산의 대안으로 떠오르고 있다고 평가했고, KB증권은 한국...",
+          "pubDate": "Fri, 01 Jan 2027 10:53:00 +0900"
         },
         {
-          "title": "[글로벌 마켓 리포트 12월 31일]",
-          "source": "newspim.com",
-          "url": "https://www.newspim.com/news/view/20261231000293",
-          "description": "이날 뉴욕 채권시장 후반 글로벌 채권 금리의 벤치마크인 미국 10년 만기 국채 금리는 전장 대비 0.6bp(1bp=0.01%포인트) 하락한 5.058%를 기록했다. 연준의 통화정책에 민감한 2년 만기 국채 금리는 2.3bp 내린 4.841%를...",
-          "pubDate": "Thu, 31 Dec 2026 10:15:00 +0900"
+          "title": "오늘 금(금값, 금시세) 1월1일, 순금 18K 등 새해 첫 얼마?",
+          "source": "cbci.co.kr",
+          "url": "https://www.cbci.co.kr/news/articleView.html?idxno=640552",
+          "description": "원자재 가격이 일제히 치솟자 인플레이션 경계감이 커지며 채권 금리와 달러화도 동반 상승했다. 미국 국채 10년물 수익률은 0.15%포인트 오른 5.21%로 1999년 이후 가장 높은 연말 수준을 기록했고, 2년물(4.98...",
+          "pubDate": "Fri, 01 Jan 2027 10:14:00 +0900"
         },
         {
-          "title": "국내 증시 조정에 국민연금 적립금 1600조 밑으로…수익률 8.25%",
-          "source": "edaily.co.kr",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02072966645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-          "description": "물가 상승 우려와 주요국 중앙은행의 긴축 기조에 따른 시장금리 상승이 채권 평가가치 하락으로 이어졌다. 대체투자와 단기자금 수익률도 각각 -1.34%, -1.92%에 그쳤다. 하반기 국내 증시 하락으로 국민연금의...",
-          "pubDate": "Thu, 31 Dec 2026 09:28:00 +0900"
+          "title": "[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감...",
+          "source": "newsprime.co.kr",
+          "url": "http://www.newsprime.co.kr/news/article.html?no=761491",
+          "description": "글로벌 채권금리의 벤치마크인 미 10년물 국채금리는 전장 대비 14.36bp 오른 5.20%를 기록했다. 통화정책에 민감한 미 2년물 국채금리도 14.44bp 상승한 4.98%를 나타냈다. 주요 통화 대비 달러 가치를 나타내는...",
+          "pubDate": "Fri, 01 Jan 2027 10:06:00 +0900"
         }
       ]
     },
     {
       "keyword": "한화생명|킥스",
-      "summary": "12월 31일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. srtimes.kr, fntimes.com, ceoscoredaily.com 등에서 보도되었으며, 2027, 금융, 대전환 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "1월 1일 기준 \"한화생명|킥스\" 관련 뉴스 5건이 수집되었습니다. smarttoday.co.kr, smartbizn.com, srtimes.kr 등에서 보도되었으며, 2027, 한화생명, 금융 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
+        {
+          "title": "[보험업 재편②] GA에 영업하는 보험사들…달라지는 수수료 경쟁",
+          "source": "smarttoday.co.kr",
+          "url": "https://www.smarttoday.co.kr/ko-kr/articles/115006",
+          "description": "한화생명과 삼성생명, 신한라이프, 삼성화재, DB손해보험, 현대해상 등이 자회사형 GA를 운영하고 있다.... GA 채널의 불완전판매비율과 계약유지율 등에 대한 평가 결과를 지급여력제도(킥스·K-ICS)상 요구자본에 반영하는...",
+          "pubDate": "Thu, 31 Dec 2026 14:34:00 +0900"
+        },
+        {
+          "title": "내실 다지는 한화생명·손보···기업가치 제고 속도낼까",
+          "source": "smartbizn.com",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=164045",
+          "description": "| 스마트비즈 = 기하늘 기자 | 한화생명과 한화손해보험(이하 한화손보)이 수익성 중심의 영업 전략을 통해... 올해 3분기 말 기준 경과조치 적용 후 지급여력비율(K-ICS·킥스)은 173.2%로 전년 말(157.5%) 대비 15.7%포인트...",
+          "pubDate": "Thu, 31 Dec 2026 12:42:00 +0900"
+        },
         {
           "title": "[2027 금융 대전환⑥] IFRS18 도입…보험사 영업이익 판도 달라진다",
           "source": "srtimes.kr",
           "url": "http://www.srtimes.kr/news/articleView.html?idxno=220564",
-          "description": "한화생명은 환율과 주식시장 변동 등에 따른 비경상적 요인 영향으로 1,073억원 손실을 기록했다. 특히... 업계에서도 회사별 CSM(보험계약마진), 지급여력비율(K-ICS·킥스) 등 다양한 지표를 활용해 경영성과와...",
+          "description": "한화생명은 환율과 주식시장 변동 등에 따른 비경상적 요인 영향으로 1,073억원 손실을 기���했다. 특히... 업계에서도 회사별 CSM(보험계약마진), 지급여력비율(K-ICS·킥스) 등 다양한 지표를 활용해 경영성과와...",
           "pubDate": "Thu, 31 Dec 2026 12:06:00 +0900"
         },
         {
@@ -105,63 +119,49 @@
           "title": "[2027 금융 대전환⑤] 자본의 질 따지는 보험업계…기본자본 규제에 부...",
           "source": "srtimes.kr",
           "url": "http://www.srtimes.kr/news/articleView.html?idxno=219909",
-          "description": "(K-ICS·킥스)에서 기본자본의 질까지 확대하면서 보험업계의 자본관��� 부담이 커질 것으로 전망된다.... 한화생명도 50.1%로 기준선을 가까스로 웃돌았다. 생명보험사 중에서는 KDB생명의 기본자본비율이 0.2%로 가장...",
+          "description": "(K-ICS·킥스)에서 기본자본의 질까지 확대하면서 보험업계의 자본관리 부담이 커질 것으로 전망된다.... 한화생명도 50.1%로 기준선을 가까스로 웃돌았다. 생명보험사 중에서는 KDB생명의 기본자본비율이 0.2%로 가장...",
           "pubDate": "Thu, 31 Dec 2026 08:26:00 +0900"
-        },
-        {
-          "title": "‘삼성家 쏠림’에 가린 건전성 한계…보험주 시총 115조 돌파에도 킥스...",
-          "source": "ceoscoredaily.com",
-          "url": "https://www.ceoscoredaily.com/page/view/2026122817341843686",
-          "description": "보험사가 투자 목적으로 보유한 주식 가격이 떨어지면서 신지급여력(K-ICS, 킥스)비율이 하락한... ◇ 삼성생명 시총 56조…한화생명, SGI서울보증 제치고 4위로 다만 상승의 과실이 고르게 나뉘지는 않았다....",
-          "pubDate": "Wed, 30 Dec 2026 17:40:00 +0900"
-        },
-        {
-          "title": "[보험사 풍향계] 현대해상-변협, 운전자 대상 변호사 추천 역량↑ 外",
-          "source": "ekn.kr",
-          "url": "https://www.ekn.kr/web/view.php?key=20261230022429700",
-          "description": "◇ 한화생명, '더 빠른' 신속민원 처리속도 구현 보험 계약서류 또는 증명서 관련 민원을 제기한 한화생명... 기본자본 신지급여력제도(K-ICS·킥스) 비율도 시행된다. 보험사가 예상치 못한 손실을 입었을 때에도 안정적인...",
-          "pubDate": "Wed, 30 Dec 2026 17:40:00 +0900"
         }
       ]
     },
     {
       "keyword": "반도체 -삼성",
-      "summary": "12월 31일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. gosiweek.com, fntimes.com, srtimes.kr 등에서 보도되었으며, 2026, 결산, 개미 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
+      "summary": "1월 1일 기준 \"반도체 -삼성\" 관련 뉴스 5건이 수집되었습니다. chosun.com, kpenews.com, autodaily.co.kr 등에서 보도되었으며, 반도체, 세계, 최대 등의 내용이 주요 이슈로 다뤄지고 있습니다.",
       "articles": [
         {
-          "title": "로아앤코그룹, 계열사 공급망 통합 추진…반도체·첨단소재 사업 연계 ...",
-          "source": "gosiweek.com",
-          "url": "https://www.gosiweek.com/article/1065583240571853",
-          "description": "로아앤코그룹은 반도체 장비와 첨단소재, 정밀제조 등 그룹 내 제조 사업을 연계해 원가 경쟁력을 높이고... 이를 위해 지난 30일 삼성전자 구매·공급망 관리(SCM) 분야 경력을 보유한 오흥선 신임 사장을...",
-          "pubDate": "Thu, 31 Dec 2026 12:22:00 +0900"
+          "title": "재산 34조 이재용 세계 부호 95위... 반도체 호황에 58단계 올라",
+          "source": "chosun.com",
+          "url": "https://www.chosun.com/economy/industry-company/2027/01/01/2T226237YFDLBEKO6UUPXDBQYQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+          "description": "이 회장의 자산이 늘어난 것은 AI(인공지능)발 반도체 호황으로 삼성전자 등 주요 계열사 주가가 크게 올랐기 때문으로 분석된다. 이 회장에 이은 국내 2위는 조정호 메리츠금융지주 회장으로 순자산 105억달러로...",
+          "pubDate": "Fri, 01 Jan 2027 12:24:00 +0900"
         },
         {
-          "title": "현대건설 15조 돌파…건설업계 실적 희비 엇갈려[2026 건설사 결산]",
-          "source": "fntimes.com",
-          "url": "https://www.fntimes.com/html/view.php?ud=202612311209278718b372994c95_18",
-          "description": "삼성물산 건설부문도 반도체 계열사 관련 일감을 바탕으로 영업이익을 50% 이상 늘렸다. 현대건설과 현대엔지니어링은 주택사업 현장의 원가율을 낮추면서 수익성 개선에 나섰다. DL이앤씨는 울산 샤힌 프로젝트의...",
-          "pubDate": "Thu, 31 Dec 2026 12:18:00 +0900"
+          "title": "ETF 시장 외형 성장 속 대형 상품 집중도 높아져..순자산 1조원 이상 85개",
+          "source": "kpenews.com",
+          "url": "https://kpenews.com/View.aspx?No=4382742",
+          "description": "반도체 업종과 국내외 대표지수를 추종하는 ETF가 대형화를 주도했다. 순자산 20조원을 넘어선... 삼성자산운용의 'KODEX 200'과 미래에셋자산운용의 'TIGER 미국SP500'은 지난해 순자산 20조원을 각각 돌파했다....",
+          "pubDate": "Fri, 01 Jan 2027 12:20:00 +0900"
         },
         {
-          "title": "삼성·SK 빼면 국내 증시 시총 159조 증발…두 그룹 비중 54% 육박",
-          "source": "srtimes.kr",
-          "url": "http://www.srtimes.kr/news/articleView.html?idxno=221785",
-          "description": "10대 그룹 시총 3,323조원…삼성·SK 증가액이 전체 증가액 웃돌아 반도체 호황에 SK 63%·삼성 45%↑…HD현대·두산·한화 두 자릿수 하락  올해 국내 증시 시가총액이 700조원 넘게 불어났지만 삼성과...",
-          "pubDate": "Thu, 31 Dec 2026 12:18:00 +0900"
+          "title": "9년 소송 끝낸 SK 최태원⋯세계 '반도체 패권' 도전",
+          "source": "autodaily.co.kr",
+          "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=603313",
+          "description": "특히 삼성전자는 메모리 반도체와 파운드리, 첨단 패���징을 연계한 종합 반도체 사업 역량을 앞세워 HBM 시장 주도권 탈환을 노리고 있다. SK하이닉스도 지난해 12월 차세대 HBM4E 생산에 착수하며 기술 경쟁력 확보에...",
+          "pubDate": "Fri, 01 Jan 2027 12:18:00 +0900"
         },
         {
-          "title": "[뉴스클레임 사설]2026년 개미 28조 물린 최악의 해",
-          "source": "newsclaim.co.kr",
-          "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089407",
-          "description": "그 40% 이상을 반도체가 벌었다. 삼성전자와 SK하이닉스가 돈을 쓸어 담았다지만 서민 살림은 딴판이다. 올해 3월 말 순자산 상위 20% 가구의 재산은 하위 20%의 47.9배다. 1년 전에는 44.9배였다. 손에 쥔 것 없는 사람에게...",
-          "pubDate": "Thu, 31 Dec 2026 12:08:00 +0900"
+          "title": "용인반도체클러스터 공업용수 공급 시작…하루 최대 26만5000톤",
+          "source": "discoverynews.kr",
+          "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1111450",
+          "description": "SK하이닉스 팹 3·4기에 30만8000톤, 삼성전자 국가산업단지에 45만4000톤이 배정되며 2034년 완공을 목표로 한다. 이상일 용인특례시장은 국가 반도체 산업 경쟁력 확보를 위해 정부가 용수와 전력 등 핵심 기반시설 공급...",
+          "pubDate": "Fri, 01 Jan 2027 12:12:00 +0900"
         },
         {
-          "title": "[2026 증권시장 결산] 262조원 팔아치운 외국인, 38조원 빚낸 개미…'900...",
-          "source": "cnbizm.com",
-          "url": "https://www.cnbizm.com/news/articleView.html?idxno=326495",
-          "description": "글로벌 AI 투자 확대에 따른 반도체 수요 기대가 삼성전자와 SK하이닉스 주가를 밀어 올리면서 코스피는 지난해 10월 4000선을 돌파한 데 이어 올해 1월 5000선, 2월 6000선을 차례로 넘어섰다. 3월 이란 전쟁으로 하루 12...",
-          "pubDate": "Thu, 31 Dec 2026 12:06:00 +0900"
+          "title": "지난해 수출 역대 최대 1조1931억 달러…반도체 호황에도 서민경제 대책...",
+          "source": "topstarnews.net",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315957",
+          "description": "○ 삼성전자·SK하이닉스가 주도한 반도체 호황…수출 의존도 44.8% 지난해 반도체 수출은 5342억 달러로 전년 대비 208.1% 증가했���. 전체 수출액에서 반도체가 차지하는 비중은 2024년 20.8%, 2025년 24.4%에서 지난해 44.8%까지...",
+          "pubDate": "Fri, 01 Jan 2027 12:10:00 +0900"
         }
       ]
     }
